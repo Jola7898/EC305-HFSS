@@ -1,0 +1,139 @@
+{
+  "EXP2": {
+    "S21_dB_at_1GHz": -0.18,
+    "S21_dB_at_10GHz": -1.78,
+    "S21_dB_at_20GHz": -3.14,
+    "worst_S11_dB_below_18GHz": -23.98,
+    "eeff_theory": 3.325,
+    "Z0_theory_ohm": 50.8,
+    "eeff_sim_1GHz": 3.6,
+    "eeff_sim_10GHz": 3.83,
+    "eeff_sim_20GHz": 4.09
+  },
+  "EXP3": {
+    "A": {
+      "TE10": {
+        "fc_theory_GHz": 6.56,
+        "fc_sim_GHz": 6.56
+      },
+      "TE20": {
+        "fc_theory_GHz": 13.11,
+        "fc_sim_GHz": 13.12
+      },
+      "TE01": {
+        "fc_theory_GHz": 14.75,
+        "fc_sim_GHz": 14.76
+      },
+      "TE11/TM11": {
+        "fc_theory_GHz": 16.15,
+        "fc_sim_GHz": 16.16
+      }
+    },
+    "B": {
+      "TE10": {
+        "fc_theory_GHz": 4.52,
+        "fc_sim_GHz": 4.56
+      },
+      "TE20": {
+        "fc_theory_GHz": 9.05,
+        "fc_sim_GHz": 9.04
+      },
+      "TE01": {
+        "fc_theory_GHz": 10.18,
+        "fc_sim_GHz": 10.12
+      },
+      "TE11/TM11": {
+        "fc_theory_GHz": 11.14,
+        "fc_sim_GHz": 11.08
+      }
+    },
+    "C": {
+      "TE10": {
+        "fc_theory_GHz": 6.56,
+        "fc_sim_GHz": 6.56
+      },
+      "TE20": {
+        "fc_theory_GHz": 13.11,
+        "fc_sim_GHz": 13.12
+      },
+      "TE01": {
+        "fc_theory_GHz": 14.75,
+        "fc_sim_GHz": 14.76
+      },
+      "TE11/TM11": {
+        "fc_theory_GHz": 16.15,
+        "fc_sim_GHz": 16.16
+      }
+    },
+    "alpha_c_10GHz": {
+      "sim": 0.01248,
+      "theory": 0.01248
+    },
+    "alpha_d_10GHz": {
+      "sim": 0.1697,
+      "theory": 0.1703
+    },
+    "beta_TE10_10GHz": {
+      "sim": 158.24,
+      "theory": 158.24
+    }
+  },
+  "EXP5": {
+    "A": {
+      "S13_dB": -4.07,
+      "S23_dB": -4.06,
+      "S33_dB": -6.65,
+      "S12_dB": -2.71,
+      "S11_dB": -11.4,
+      "phase_S13_minus_S23_deg": 179.9
+    },
+    "B": {
+      "S13_dB": -4.79,
+      "S23_dB": -4.79,
+      "S33_dB": -4.73,
+      "S12_dB": -2.05,
+      "S11_dB": -13.49,
+      "phase_S13_minus_S23_deg": -180.0
+    }
+  },
+  "EXP6": {
+    "dB_S11": -21.19,
+    "dB_S22": -21.0,
+    "dB_S33": -4.73,
+    "dB_S44": -7.74,
+    "dB_S12": -6.1,
+    "dB_S13": -4.82,
+    "dB_S23": -4.81,
+    "dB_S14": -3.81,
+    "dB_S24": -3.83,
+    "dB_S34": -63.11,
+    "phase_S13_S23_deg": -0.0,
+    "phase_S14_S24_deg": 180.0,
+    "min_E_H_isolation_dB_8to12GHz": 53.8
+  },
+  "EXP8": {
+    "f_res_GHz": 2.38,
+    "S11_min_dB": -22.96,
+    "BW_lo_GHz": 2.355,
+    "BW_hi_GHz": 2.405,
+    "BW_MHz": 50.0,
+    "VSWR_min": 1.153,
+    "peak_gain_dBi": 3.67,
+    "HPBW_phi0_deg": 77.0,
+    "HPBW_phi90_deg": 92.0,
+    "front_to_back_dB": 11.6,
+    "W_theory_mm": 38.01,
+    "L_theory_mm": 29.42,
+    "eeff_theory": 4.086,
+    "dL_mm": 0.739
+  },
+  "BONUS": {
+    "S11_dB_3p75": -2.58,
+    "ActiveS_dB_3p75": -2.13,
+    "peak_gain_dBi": 8.58,
+    "peak_dir_dBi": 11.66,
+    "beam_theta_deg": 22.0,
+    "beam_phi_deg": 296.0,
+    "broadside_gain_dBi": 5.95
+  }
+}

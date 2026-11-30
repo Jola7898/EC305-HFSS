@@ -1,0 +1,4232 @@
+$begin 'AnsoftProject'
+	Created='Mon Aug 24 15:05:40 2026'
+	Product='ElectronicsDesktopStudent'
+	FileOwnedByWorkbench=false
+	$begin 'Desktop'
+		Version(2025, 2)
+		InfrastructureVersion(1, 0)
+		$begin 'FactoryHeader'
+			$begin 'geometry3deditor'
+				KernelVersion(2, 0)
+				ProjectContainsGeometry3D='1'
+			$end 'geometry3deditor'
+		$end 'FactoryHeader'
+	$end 'Desktop'
+	UsesAdvancedFeatures=false
+	NextUniqueID=0
+	MoveBackwards=false
+	$begin 'HFSSEnvironment'
+		Version(1, 0)
+	$end 'HFSSEnvironment'
+	$begin 'Q3DEnvironment'
+		Version(1, 0)
+	$end 'Q3DEnvironment'
+	$begin '2DExtractorEnvironment'
+		Version(1, 0)
+	$end '2DExtractorEnvironment'
+	$begin 'Maxwell3DEnvironment'
+		Version(1, 0)
+	$end 'Maxwell3DEnvironment'
+	$begin 'Maxwell2DEnvironment'
+		Version(1, 0)
+	$end 'Maxwell2DEnvironment'
+	$begin 'RMxprtEnvironment'
+		Version(1, 0)
+	$end 'RMxprtEnvironment'
+	$begin 'MaxCirEnvironment'
+		Version(1, 0)
+	$end 'MaxCirEnvironment'
+	$begin 'IcepakEnvironment'
+		Version(1, 0)
+	$end 'IcepakEnvironment'
+	$begin 'NexximEnvironment'
+		Version(1, 0)
+	$end 'NexximEnvironment'
+	$begin 'SimplorerEnvironment'
+		Version(1, 0)
+	$end 'SimplorerEnvironment'
+	$begin 'SchematicEnvironment'
+		Version(1, 0)
+	$end 'SchematicEnvironment'
+	$begin 'geometry3deditor'
+		Version(1, 0)
+	$end 'geometry3deditor'
+	ReadVersion=12
+	$begin 'DesignMgrEnvironment'
+		CompInstCounter=1
+		GPortCounter=0
+		NetCounter=0
+		Alias('Ieee;Simplorer Elements\\Ieee', 'Std;Simplorer Elements\\Std', 'Basic_VHDLAMS;Simplorer Elements\\Basic Elements VHDLAMS\\Basic Elements VHDLAMS', 'Digital_Elements;Simplorer Elements\\Digital Elements\\Digital Elements', 'Transformations;Simplorer Elements\\Tools\\Transformations\\Transformations', 'HEV_VHDLAMS;Simplorer Elements\\HEV VHDLAMS\\HEV VHDLAMS', 'automotive_vda;Simplorer Elements\\VDALibs VHDLAMS\\automotive_vda', 'example_boardnet;Simplorer Elements\\VDALibs VHDLAMS\\example_boardnet', 'example_ecar;Simplorer Elements\\VDALibs VHDLAMS\\example_ecar', 'fundamentals_vda;Simplorer Elements\\VDALibs VHDLAMS\\fundamentals_vda', 'hybrid_emc_vda;Simplorer Elements\\VDALibs VHDLAMS\\hybrid_emc_vda', 'megma;Simplorer Elements\\VDALibs VHDLAMS\\megma', 'modelica_rotational;Simplorer Elements\\VDALibs VHDLAMS\\modelica_rotational', 'modelica_thermal;Simplorer Elements\\VDALibs VHDLAMS\\modelica_thermal', 'modelica_translational;Simplorer Elements\\VDALibs VHDLAMS\\modelica_translational', 'spice2vhd;Simplorer Elements\\VDALibs VHDLAMS\\spice2vhd', 'spice2vhd_devices;Simplorer Elements\\VDALibs VHDLAMS\\spice2vhd_devices', 'aircraft_electrical_vhdlams;Simplorer Elements\\Aircraft Electrical VHDLAMS\\Aircraft Electrical VHDLAMS', 'power_system_vhdlams;Simplorer Elements\\Power System VHDLAMS\\Power System VHDLAMS')
+	$end 'DesignMgrEnvironment'
+	$begin 'ProjectDatasets'
+		NextUniqueID=0
+		MoveBackwards=false
+		DatasetType='ProjectDatasetType'
+		$begin 'DatasetDefinitions'
+		$end 'DatasetDefinitions'
+	$end 'ProjectDatasets'
+	VariableOrders[0:]
+	$begin 'Definitions'
+		$begin 'Materials'
+			$begin 'vacuum'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=230
+						Green=230
+						Blue=230
+						Transparency=0.949999988079071
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permittivity='1'
+				ModTime=1499970477
+				Library='Materials'
+				LibLocation='SysLibrary'
+				ModSinceLib=false
+			$end 'vacuum'
+			$begin 'teflon_based'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic', 'Thermal')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=26
+						Green=26
+						Blue=26
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permittivity='2.08'
+				dielectric_loss_tangent='0.001'
+				thermal_conductivity='0.35'
+				mass_density='2200'
+				specific_heat='1050'
+				thermal_expansion_coefficient='0.00016'
+				ModTime=1499970477
+				Library='Materials'
+				LibLocation='SysLibrary'
+				ModSinceLib=false
+			$end 'teflon_based'
+		$end 'Materials'
+		$begin 'SurfaceMaterials'
+		$end 'SurfaceMaterials'
+		$begin 'Scripts'
+		$end 'Scripts'
+		$begin 'Symbols'
+			$begin 'HFSSDesign1'
+				ModTime=1787563506
+				Library=''
+				ModSinceLib=false
+				LibLocation='Project'
+				HighestLevel=1
+				Normalize=true
+				InitialLevels(0, 1)
+				$begin 'Graphics'
+					Rect(0, 0, 0, 0, 0.00254, 0.00254, 0.00508, 0.00508, 0, 0, 0)
+				$end 'Graphics'
+			$end 'HFSSDesign1'
+		$end 'Symbols'
+		$begin 'DefInfo'
+			HFSSDesign1(0, 0, '', 1787563506, '', 'HFSSDesign1', '', '', '', '', '', 'Design.bmp', '', 'Project', '', '', 1787563506, '', 0)
+		$end 'DefInfo'
+		$begin 'Compdefs'
+			$begin 'HFSSDesign1'
+				Library=''
+				CircuitEnv=1
+				Refbase='U'
+				NumParts=1
+				ModSinceLib=true
+				$begin 'Properties'
+					TextProp('Representation', 'SRD', '', 'HFSSDesign1')
+					TextProp('Owner', 'SRD', '', 'HFSS')
+				$end 'Properties'
+				CompExtID=6
+			$end 'HFSSDesign1'
+		$end 'Compdefs'
+	$end 'Definitions'
+	DesignIDServer=2
+	MoveBackwards=false
+	$begin 'HFSSModel'
+		RepRewriteV2=true
+		Name='HFSSDesign1'
+		DesignID=0
+		'Use Advanced DC Extrapolation'=false
+		'Use Power S'=false
+		'Export FRTM After Simulation'=false
+		'Export Rays After Simulation'=false
+		'Export After Simulation'=false
+		'Allow Material Override'=false
+		'Calculate Lossy Dielectrics'=false
+		'Perform Minimal validation'=false
+		$begin 'TemperatureSettings'
+			IncludeTemperatureDependence=false
+			EnableFeedback=false
+			Temperatures(6, '22cel')
+		$end 'TemperatureSettings'
+		ObjsEnabledForDeformation()
+		'Port Validation Settings'='Standard'
+		'Save Adaptive support files'=false
+		SolutionType='HFSS Terminal Network'
+		$begin 'DrivenOptions'
+			AutoOpen=false
+		$end 'DrivenOptions'
+		MaterialDensity=1
+		MassOfTissue=1
+		VoxelSize=1
+		TissueObjectList=-1
+		AverageSarMethod=0
+		UseAutoDCThickness=true
+		HaveZwaveSupport=true
+		SolveInsideThreshold=100000
+		$begin 'OutputVariable'
+			NextUniqueID=0
+			MoveBackwards=false
+		$end 'OutputVariable'
+		$begin 'ModelSetup'
+			$begin 'DesignDatasets'
+				NextUniqueID=0
+				MoveBackwards=false
+				DatasetType='DesignDatasetType'
+				$begin 'DatasetDefinitions'
+				$end 'DatasetDefinitions'
+			$end 'DesignDatasets'
+			$begin 'Properties'
+				VariableProp('a', 'UD', '', '22.86mm')
+				VariableProp('b', 'UD', '', '10.16mm')
+				VariableProp('l', 'UD', '', '100mm')
+			$end 'Properties'
+			VariableOrders[3: 'a', 'b', 'l']
+			$begin 'Editor3D Doc Preferences'
+				BackgroundColorVersion=1
+				'Plane Background'=0
+				'Need Lights'=true
+				'Ambient Light'=8355711
+				'Num Lights'=1
+				Light0[4: 16777215, 0.75, -0.150000005960464, -0.629999995231628]
+				Ver=2
+			$end 'Editor3D Doc Preferences'
+			SnapMode=31
+			WorkingCS=1
+			$begin 'GeometryCore'
+				BlockVersionID=3
+				DataVersion=2
+				NativeKernel='PARASOLID'
+				NativeKernelVersionID=25
+				Units='mm'
+				ModelExtents=10000
+				InstanceID=-1
+				$begin 'ValidationOptions'
+					EntityCheckLevel='Strict'
+					IgnoreUnclassifiedObjects=false
+					SkipIntersectionChecks=false
+				$end 'ValidationOptions'
+				ContainsGeomLinkUDM=false
+				$begin 'GeometryOperations'
+					BlockVersionID=2
+					$begin 'AnsoftRangedIDServerManager'
+						$begin 'AnsoftRangedIDServer'
+							IDServerObjectTypeID=0
+							IDServerRangeMin=0
+							IDServerRangeMax=2146483647
+							NextUniqueID=33
+							MoveBackwards=false
+						$end 'AnsoftRangedIDServer'
+						$begin 'AnsoftRangedIDServer'
+							IDServerObjectTypeID=1
+							IDServerRangeMin=2146483648
+							IDServerRangeMax=2146485547
+							NextUniqueID=2146483654
+							MoveBackwards=false
+						$end 'AnsoftRangedIDServer'
+					$end 'AnsoftRangedIDServerManager'
+					StartBackGroundFaceID=2146483648
+					$begin 'CoordinateSystems'
+					$end 'CoordinateSystems'
+					$begin 'OperandCSs'
+					$end 'OperandCSs'
+					$begin 'SubModelDefinitions'
+					$end 'SubModelDefinitions'
+					$begin 'Groups'
+					$end 'Groups'
+					$begin 'UserDefinedModels'
+					$end 'UserDefinedModels'
+					$begin 'OperandUserDefinedModels'
+					$end 'OperandUserDefinedModels'
+					$begin 'ToplevelParts'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Box1'
+								Flags=''
+								Color='(26 26 26)'
+								Transparency=0
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=-1
+								MaterialValue='"teflon_based"'
+								SurfaceMaterialValue='""'
+								SolveInside=true
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								IsSurfaceMaterialEditable=true
+								UseMaterialAppearance=true
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'PhysicsAttributes'
+								SuppressedForPhysics='False'
+								SuppressedForPhysicsEditable=true
+							$end 'PhysicsAttributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Box'
+									ID=5
+									ReferenceCoordSystemID=1
+									$begin 'BoxParameters'
+										KernelVersion=25
+										XPosition='-a/2'
+										YPosition='-b/2'
+										ZPosition='0mm'
+										XSize='a'
+										YSize='b'
+										ZSize='l'
+									$end 'BoxParameters'
+									ParentPartID=6
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=6
+											NumWires=0
+											NumLoops=6
+											NumCoedges=24
+											NumEdges=12
+											NumVertices=8
+										$end 'Topology'
+										BodyID=6
+										StartFaceID=7
+										StartEdgeID=13
+										StartVertexID=25
+										NumNewFaces=6
+										NumNewEdges=12
+										NumNewVertices=8
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+									$end 'OperationIdentity'
+								$end 'Operation'
+							$end 'Operations'
+							$begin 'SubregionDependencyInformation'
+								ChildSubregions[0:]
+							$end 'SubregionDependencyInformation'
+						$end 'GeometryPart'
+					$end 'ToplevelParts'
+					$begin 'OperandParts'
+					$end 'OperandParts'
+					$begin 'Planes'
+					$end 'Planes'
+					$begin 'Points'
+					$end 'Points'
+					$begin 'GeometryEntityLists'
+					$end 'GeometryEntityLists'
+					$begin 'CachedNames'
+						$begin 'allobjects'
+							allobjects(-1)
+						$end 'allobjects'
+						$begin 'box'
+							box(1)
+						$end 'box'
+						$begin 'global'
+							global(-1)
+						$end 'global'
+						$begin 'model'
+							model(-1)
+						$end 'model'
+					$end 'CachedNames'
+				$end 'GeometryOperations'
+				$begin 'GeometryDependencies'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 5)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+				$end 'GeometryDependencies'
+			$end 'GeometryCore'
+			$begin 'AssignedEntities'
+				AssignedObject[1: 6]
+				$begin 'AssignedFace'
+					kID=7
+					$begin 'FaceData'
+						ParentObjectID=6
+						NormalValid=false
+						$begin 'FaceGeomTopol'
+							FaceTopol(1, 4, 4, 4)
+							$begin 'FaceGeometry'
+								Area=232.2576
+								FcUVMid(0, 0, 100)
+								$begin 'FcTolVts'
+									TolVt(11.43, -5.08, 100, 5e-07)
+									TolVt(11.43, 5.08, 100, 5e-07)
+									TolVt(-11.43, 5.08, 100, 5e-07)
+									TolVt(-11.43, -5.08, 100, 5e-07)
+								$end 'FcTolVts'
+							$end 'FaceGeometry'
+						$end 'FaceGeomTopol'
+					$end 'FaceData'
+				$end 'AssignedFace'
+				$begin 'AssignedFace'
+					kID=8
+					$begin 'FaceData'
+						ParentObjectID=6
+						NormalValid=false
+						$begin 'FaceGeomTopol'
+							FaceTopol(1, 4, 4, 4)
+							$begin 'FaceGeometry'
+								Area=232.2576
+								FcUVMid(0, 0, 0)
+								$begin 'FcTolVts'
+									TolVt(11.43, -5.08, 0, 5e-07)
+									TolVt(-11.43, -5.08, 0, 5e-07)
+									TolVt(-11.43, 5.08, 0, 5e-07)
+									TolVt(11.43, 5.08, 0, 5e-07)
+								$end 'FcTolVts'
+							$end 'FaceGeometry'
+						$end 'FaceGeomTopol'
+					$end 'FaceData'
+				$end 'AssignedFace'
+			$end 'AssignedEntities'
+			GroupByMaterial=true
+			GroupSheetByMaterial=true
+			GroupCompByDefID=true
+			DoNotOrganizeUnderGroup=false
+			DoNotOrganizeUnderComponent=false
+			OrganizeLightweight=false
+			ShowGroup=true
+			$begin 'LastUserInputs'
+			$end 'LastUserInputs'
+		$end 'ModelSetup'
+		$begin '3DComponent'
+			$begin 'NativeComponentVisualization'
+			$end 'NativeComponentVisualization'
+		$end '3DComponent'
+		$begin 'BoundarySetup'
+			$begin 'GlobalBoundData'
+				PortImpedance='1'
+				GlobalMaterialEnv='vacuum'
+				UseTotalFieldFormulation=false
+				HybridRegionCouplingType='TwoWayCoupled'
+				$begin 'AntennaSourceToBlockageMap'
+				$end 'AntennaSourceToBlockageMap'
+				$begin 'HybridRegionIDToBlockageMap'
+				$end 'HybridRegionIDToBlockageMap'
+				$begin 'RegionGroupsOrderedByID'
+				$end 'RegionGroupsOrderedByID'
+				$begin 'HybridRegionSources'
+				$end 'HybridRegionSources'
+				'Current Source Conformance'='Auto'
+				'Thin Sources'=false
+			$end 'GlobalBoundData'
+			$begin 'Boundaries'
+				NextUniqueID=2
+				MoveBackwards=false
+				$begin 'port1'
+					ID=0
+					BoundType='Wave Port'
+					IsComponent=false
+					Faces(7)
+					WavePortType='Modal'
+					NumModes=5
+					PECCapPartID=-1
+					UseLineModeAlignment=false
+					DoDeembed=false
+					DeembedDist='0mm'
+					ParentBndID=-1
+					ImpedanceType='Impedance'
+					$begin 'Modes'
+						$begin 'Mode1'
+							ModeNum=1
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode1'
+						$begin 'Mode2'
+							ModeNum=2
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode2'
+						$begin 'Mode3'
+							ModeNum=3
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode3'
+						$begin 'Mode4'
+							ModeNum=4
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode4'
+						$begin 'Mode5'
+							ModeNum=5
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode5'
+					$end 'Modes'
+					UseAnalyticAlignment=false
+					ShowReporterFilter=false
+					ReporterFilter(true, true, true, true, true)
+					SpecifyWaveDirection=false
+					WaveDirectionComputed=true
+					SpecifiedWaveDirectionFlip=false
+				$end 'port1'
+				$begin 'port2'
+					ID=1
+					BoundType='Wave Port'
+					IsComponent=false
+					Faces(8)
+					WavePortType='Modal'
+					NumModes=5
+					PECCapPartID=-1
+					UseLineModeAlignment=false
+					DoDeembed=false
+					DeembedDist='0mm'
+					ParentBndID=-1
+					ImpedanceType='Impedance'
+					$begin 'Modes'
+						$begin 'Mode1'
+							ModeNum=1
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode1'
+						$begin 'Mode2'
+							ModeNum=2
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode2'
+						$begin 'Mode3'
+							ModeNum=3
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode3'
+						$begin 'Mode4'
+							ModeNum=4
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode4'
+						$begin 'Mode5'
+							ModeNum=5
+							UseIntLine=false
+							CharImp='Zpi'
+						$end 'Mode5'
+					$end 'Modes'
+					UseAnalyticAlignment=false
+					ShowReporterFilter=false
+					ReporterFilter(true, true, true, true, true)
+					SpecifyWaveDirection=false
+					WaveDirectionComputed=true
+					SpecifiedWaveDirectionFlip=false
+				$end 'port2'
+			$end 'Boundaries'
+			$begin 'ProductSpecificData'
+				$begin 'SBRTxRxSettings'
+				$end 'SBRTxRxSettings'
+				$begin 'SBRCreepingWaveSettings'
+					CWRaySampleDensity=10
+					CWRayCutoffDb=40
+					CWCurvatureSensitivity=50
+					CWAngularRayInterval=2
+				$end 'SBRCreepingWaveSettings'
+				$begin 'SBRBlockageSettings'
+				$end 'SBRBlockageSettings'
+				$begin 'PMLData'
+					$begin 'PMLGroups'
+					$end 'PMLGroups'
+				$end 'PMLData'
+				$begin 'SortOrder'
+					Port[1: -1]
+					Terminal[1: -1]
+				$end 'SortOrder'
+				'Phase Center Mode'='SinglePhaseCenter'
+				'Single Phase Center'=-1
+				$begin 'SBRWedgeSettings'
+					MaxWedgeAngle='135deg'
+					IncludeSheetEdges=true
+					ApplySourceDistFilter=false
+					EnableWedgeEditing=false
+					EnableAutomaticWedges=true
+					EditType[0:]
+					SelectionType[0:]
+					ObjectID[0:]
+					FaceID[0:]
+					EdgeID[0:]
+					EdgeFaceID1[0:]
+					EdgeFaceID2[0:]
+					StartX[0:]
+					StartY[0:]
+					StartZ[0:]
+					MidX[0:]
+					MidY[0:]
+					MidZ[0:]
+					EndX[0:]
+					EndY[0:]
+					EndZ[0:]
+					ApplyBoxFilter=false
+				$end 'SBRWedgeSettings'
+			$end 'ProductSpecificData'
+		$end 'BoundarySetup'
+		$begin 'ArrayDefinition'
+			NextUniqueID=0
+			MoveBackwards=false
+		$end 'ArrayDefinition'
+		$begin 'MeshSetup'
+			$begin 'MeshSettings'
+				$begin 'GlobalSurfApproximation'
+					CurvedSurfaceApproxChoice='UseSlider'
+					SliderMeshSettings=5
+				$end 'GlobalSurfApproximation'
+				$begin 'GlobalCurvilinear'
+					Apply=false
+				$end 'GlobalCurvilinear'
+				$begin 'GlobalModelRes'
+					UseAutoLength=true
+				$end 'GlobalModelRes'
+				MeshMethod='Auto'
+				UseLegacyFaceterForTauVolumeMesh=false
+				DynamicSurfaceResolution=false
+				UseFlexMeshingForTAUvolumeMesh=false
+				UseAlternativeMeshMethodsAsFallBack=true
+				AllowPhiForLayeredGeometry=true
+			$end 'MeshSettings'
+			$begin 'MeshOperations'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'MeshOperations'
+		$end 'MeshSetup'
+		$begin 'AnalysisSetup'
+			$begin 'HfssGlobalData'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'HfssGlobalData'
+			$begin 'SolveSetups'
+				NextUniqueID=1
+				MoveBackwards=false
+				$begin 'Setup1'
+					ID=0
+					SetupType='HfssDriven'
+					SolveType='Single'
+					Frequency='15GHz'
+					MaxDeltaS=0.02
+					UseMatrixConv=false
+					MaximumPasses=6
+					MinimumPasses=1
+					MinimumConvergedPasses=1
+					PercentRefinement=30
+					IsEnabled=true
+					$begin 'MeshLink'
+						ImportMesh=false
+					$end 'MeshLink'
+					BasisOrder=1
+					DoLambdaRefine=true
+					DoMaterialLambda=true
+					SetLambdaTarget=false
+					Target=0.3333
+					UseMaxTetIncrease=false
+					PortAccuracy=2
+					UseABCOnPort=false
+					SetPortMinMaxTri=false
+					PortMinTri=100
+					PortMaxTri=500
+					DrivenSolverType='Direct Solver'
+					EnhancedLowFreqAccuracy=false
+					EnhancedFEBIPreconditioner=false
+					SaveRadFieldsOnly=false
+					SaveAnyFields=true
+					IESolverType='Auto'
+					LambdaTargetForIESolver=0.15
+					UseDefaultLambdaTgtForIESolver=true
+					'IE Solver Accuracy'='Balanced'
+					InfiniteSphereSetup=-1
+					MaxPass=10
+					MinPass=1
+					MinConvPass=1
+					PerError=1
+					PerRefine=30
+					$begin 'Sweeps'
+						NextUniqueID=1
+						MoveBackwards=false
+						$begin 'Sweep'
+							ID=0
+							IsEnabled=true
+							RangeType='LinearCount'
+							RangeStart='4GHz'
+							RangeEnd='20GHz'
+							RangeCount=401
+							Type='Interpolating'
+							SaveFields=false
+							SaveRadFields=false
+							InterpTolerance=0.5
+							InterpMaxSolns=250
+							InterpMinSolns=0
+							InterpMinSubranges=1
+							InterpUseS=true
+							InterpUsePortImped=true
+							InterpUsePropConst=true
+							UseDerivativeConvergence=false
+							InterpDerivTolerance=0.2
+							UseFullBasis=true
+							EnforcePassivity=true
+							PassivityErrorTolerance=0.0001
+							EnforceCausality=false
+							SMatrixOnlySolveMode='Auto'
+						$end 'Sweep'
+					$end 'Sweeps'
+				$end 'Setup1'
+			$end 'SolveSetups'
+		$end 'AnalysisSetup'
+		$begin 'Optimetrics'
+			$begin 'OptimetricsSetups'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'OptimetricsSetups'
+		$end 'Optimetrics'
+		$begin 'Solutions'
+			FieldType='NoIncidentWave'
+			UseIncidentVoltage=true
+			IncludePortPostProcessing=false
+			UsePerElementArrayPower=true
+			UseSpecifiedIncidentPower=false
+			SourceEntry(ID=0, Index=0, Terminal=false, Terminated=false, Magnitude='1V', Phase='0deg')
+			SourceEntry(ID=0, Index=1, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=0, Index=2, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=0, Index=3, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=0, Index=4, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=1, Index=0, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=1, Index=1, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=1, Index=2, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=1, Index=3, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=1, Index=4, Terminal=false, Terminated=false, Magnitude='0V', Phase='0deg')
+			SourceEntry(ID=0, Index=0, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=0, Index=1, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=0, Index=2, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=0, Index=3, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=0, Index=4, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=1, Index=0, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=1, Index=1, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=1, Index=2, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=1, Index=3, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			SourceEntry(ID=1, Index=4, Terminal=true, Terminated=false, Resistance='0ohm', Reactance='0ohm')
+			'Use Weighted Element Pattern Postprocessing Mode'=false
+			$begin 'Contexts'
+				NextUniqueID=1
+				MoveBackwards=false
+			$end 'Contexts'
+		$end 'Solutions'
+		$begin 'PortFieldDisplay'
+			$begin 'PortFieldDisplay'
+				ScaleFactor=5
+				Solution='Setup1 : LastAdaptive'
+				Frequency='15GHz'
+			$end 'PortFieldDisplay'
+		$end 'PortFieldDisplay'
+		$begin 'FieldsReporter'
+			$begin 'FieldsCalculator'
+				Line_Discretization=1000
+				'Show Stack'=true
+				$begin 'SurfaceMeshSummary'
+					SolutionName=''
+					Variation=''
+					$begin 'MeshRowItems'
+					$end 'MeshRowItems'
+				$end 'SurfaceMeshSummary'
+			$end 'FieldsCalculator'
+			$begin 'PlotDefaults'
+				Default_SolutionId=16
+				Default_PlotFolder='Automatic'
+				Default_Phase='0deg'
+				Default_Freq='15GHz'
+			$end 'PlotDefaults'
+			$begin 'FieldsPlotManagerID'
+				NextUniqueID=1
+				MoveBackwards=false
+				NumQuantityType=1
+				$begin 'QuantityFolder_1'
+					PlotFolder='E Field'
+					PlotFolderInstance=1
+					FolderSettingsType=11
+					'Real time mode'=true
+					$begin 'ColorMapSettings'
+						ColorMapType='Spectrum'
+						SpectrumType='Rainbow'
+						UniformColor(127, 255, 255)
+						RampColor(255, 127, 127)
+					$end 'ColorMapSettings'
+					$begin 'Scale3DSettings'
+						unit=154
+						m_nLevels=10
+						minvalue=0
+						maxvalue=2287.10282700601
+						log=false
+						IntrinsicMin=0
+						IntrinsicMax=2287.10282700601
+						LimitFieldValuePrecision=false
+						FieldValuePrecisionDigits=4
+						dB=false
+						AnimationStaticScale=false
+						ScaleType=0
+						UserSpecifyValues(0)
+						ValueNumberFormatTypeAuto=0
+						ValueNumberFormatTypeScientific=false
+						ValueNumberFormatWidth=8
+						ValueNumberFormatPrecision=3
+					$end 'Scale3DSettings'
+					$begin 'Marker3DSettings'
+						MarkerType=0
+						MarkerMapSize=false
+						MarkerMapColor=false
+						MarkerSize=0.25
+					$end 'Marker3DSettings'
+					$begin 'Arrow3DSettings'
+						ArrowType=1
+						ArrowMapSize=false
+						ArrowMapColor=true
+						ShowArrowTail=true
+						ArrowSize=0.100000001490116
+						ArrowMinMagnitude=-0.5
+						ArrowMaxMagnitude=2287.60282700601
+						ArrowMagnitudeThreshold=0
+						ArrowMagnitudeFilteringFlag=false
+						ArrowMinIntrinsicMagnitude=-0.5
+						ArrowMaxIntrinsicMagnitude=2287.60282700601
+					$end 'Arrow3DSettings'
+					$begin 'DeformScaleSettings'
+						ShowDeformation=true
+						MinScaleFactor=0
+						MaxScaleFactor=1
+						DeformationScale=0
+						ShowDeformationOutline=false
+					$end 'DeformScaleSettings'
+				$end 'QuantityFolder_1'
+				NumPlots=1
+				$begin 'PlotDefinition_1'
+					PlotDefinitionType='Mesh_field_type'
+					PlotName='Mag_E1'
+					PlotDefinitionId=0
+					VersionID=0
+					SolutionId=16
+					UserSpecifyName=0
+					UserSpecifyFolder=0
+					QuantityId=2
+					PlotFolder='E Field'
+					StreamlinePlot=false
+					AdjacentSidePlot=false
+					FullModelPlot=false
+					IntrinsicVar='Freq=\'15GHz\' Phase=\'0deg\''
+					FieldPlotGeometry(1, 64, 0, 1, 6)
+					FilterIds(0)
+					$begin 'PlotOnVolumeSettings'
+						ShadingType=0
+						PlotIsoSurface=true
+						PointSize=1
+						Refinement=0
+						CloudSpacing=0.5
+						CloudMinSpacing=0.343605130910873
+						CloudMaxSpacing=1.03081548213959
+						IsoMapTransparency=true
+						IsoTransparency=0.899999976158142
+						IsoTransScaleThreshold=0.200000002980232
+						$begin 'Arrow3DSpacingSettings'
+							ArrowUniform=true
+							ArrowSpacing=2.57703876495361
+							MinArrowSpacing=1.03081548213959
+							MaxArrowSpacing=4.12326192855835
+						$end 'Arrow3DSpacingSettings'
+					$end 'PlotOnVolumeSettings'
+					EnableGaussianSmoothing=false
+					SurfaceOnly=false
+				$end 'PlotDefinition_1'
+			$end 'FieldsPlotManagerID'
+			$begin 'Report3dInGeomWnd'
+				Report3dNum=0
+			$end 'Report3dInGeomWnd'
+			$begin 'Report2dInGeomWnd'
+				Report2dNum=0
+			$end 'Report2dInGeomWnd'
+			$begin 'AntennaParametersInGeomWnd'
+				AntennaParametersNum=0
+			$end 'AntennaParametersInGeomWnd'
+			AntennaParametersPlotTablesOrder()
+		$end 'FieldsReporter'
+		$begin 'RadField'
+			$begin 'FarFieldSetups'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'FarFieldSetups'
+			$begin 'ArraySetup'
+				UseOption='NoArray'
+				$begin 'RegularArray'
+					NumUCells='10'
+					NumVCells='10'
+					CellUDist='10mm'
+					CellVDist='10mm'
+					UDirnX='1'
+					UDirnY='0'
+					UDirnZ='0'
+					VDirnX='0'
+					VDirnY='1'
+					VDirnZ='0'
+					FirstCellPosX='0mm'
+					FirstCellPosY='0mm'
+					FirstCellPosZ='0mm'
+					Behavior='UseScanAngle'
+					ScanAnglePhi='45deg'
+					ScanAngleTheta='45deg'
+					UDirnPhaseShift='0deg'
+					VDirnPhaseShift='0deg'
+				$end 'RegularArray'
+				$begin 'CustomArray'
+					NumCells=0
+					$begin 'Cell'
+					$end 'Cell'
+				$end 'CustomArray'
+				$begin 'ParametricArray'
+					DesignFrequency='1GHz'
+					LayoutType=1
+					CenterCellX='0mm'
+					CenterCellY='0mm'
+					CenterCellZ='0mm'
+					SpecifyDesignInWavelength=true
+					WidthSpacing='14.9896229mm'
+					WidthSpacingInWavelength='0.05'
+					Width='119.9169832mm'
+					WidthInWavelength='0.4'
+					LengthSpacing='14.9896229mm'
+					LengthSpacingInWavelength='0.05'
+					Length='89.9377374mm'
+					LengthInWavelength='0.3'
+					SymmetryType=0
+					StaggerAngle='0deg'
+					StaggerType=0
+					UDirnX='1'
+					UDirnY='0'
+					UDirnZ='0'
+					VDirnX='0'
+					VDirnY='1'
+					VDirnZ='0'
+					WeightType=3
+					EdgeTaperX_db='-200'
+					CosineExp='1'
+					DifferentialType=0
+					Behavior='UseScanAngle'
+					ScanAnglePhi='45deg'
+					ScanAngleTheta='45deg'
+					UDirnPhaseShift='0deg'
+					VDirnPhaseShift='0deg'
+				$end 'ParametricArray'
+			$end 'ArraySetup'
+			$begin 'NearFieldSetups'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'NearFieldSetups'
+			RadFieldComputationVersion=1.8
+			RadfieldHeaderFile='RAD262316860178756414017.tmp'
+			RadPowerMethod=0
+		$end 'RadField'
+		$begin 'SolutionManager'
+			$begin 'SimSetup'
+				TypeName='BaseSetup'
+				ID=14
+				Name='Setup1'
+				$begin 'Solution'
+					ID=15
+					Name='AdaptivePass'
+					$begin 'SimDataExtractor'
+						$begin 'Sweeps'
+							$begin 'Sweep'
+								Variable='Pass'
+								Column='1;2;3;4;5;6'
+								Units=''
+							$end 'Sweep'
+							$begin 'Sweep'
+								Variable='Freq'
+								Column='15GHz'
+								Units='GHz'
+							$end 'Sweep'
+							$begin 'PostprocessSweep'
+								Variable='NormalizedDistance'
+								RegularSweep=1
+								Units=''
+								Minimum=0
+								Maximum=1
+								Increment=0.01
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Phi'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Theta'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Phase'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+						$end 'Sweeps'
+						IsPortOnly=false
+					$end 'SimDataExtractor'
+				$end 'Solution'
+				$begin 'Solution'
+					ID=16
+					Name='LastAdaptive'
+					$begin 'SimDataExtractor'
+						SimValue('Mag_E', 1, 154, false, SimValueID=199, 3, 0, 2, 0, false, false, 6, 1, 0, 1, 1, '', 0, 0)
+						$begin 'Sweeps'
+							$begin 'Sweep'
+								Variable='Freq'
+								Column='15GHz'
+								Units='GHz'
+							$end 'Sweep'
+							$begin 'PostprocessSweep'
+								Variable='NormalizedDistance'
+								RegularSweep=1
+								Units=''
+								Minimum=0
+								Maximum=1
+								Increment=0.01
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Phi'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Theta'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Phase'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'Sweep'
+								Variable='a'
+								Column='22.86mm'
+								Units='mm'
+							$end 'Sweep'
+							$begin 'Sweep'
+								Variable='b'
+								Column='10.16mm'
+								Units='mm'
+							$end 'Sweep'
+							$begin 'Sweep'
+								Variable='l'
+								Column='100mm'
+								Units='mm'
+							$end 'Sweep'
+						$end 'Sweeps'
+						IsPortOnly=false
+					$end 'SimDataExtractor'
+				$end 'Solution'
+				$begin 'Solution'
+					ID=20
+					Name='Sweep'
+					$begin 'SimDataExtractor'
+						SimValue('Gamma(port1:1)', 2, 90, false, SimValueID=194, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+						SimValue('Gamma(port1:2)', 2, 90, false, SimValueID=195, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+						SimValue('Gamma(port1:3)', 2, 90, false, SimValueID=196, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+						SimValue('Gamma(port1:4)', 2, 90, false, SimValueID=197, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+						SimValue('Gamma(port1:5)', 2, 90, false, SimValueID=198, 3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+						$begin 'Sweeps'
+							$begin 'PostprocessSweep'
+								Variable='Freq'
+								Column='4GHz;4.04GHz;4.08GHz;4.12GHz;4.16GHz;4.2GHz;4.24GHz;4.28GHz;4.32GHz;4.36GHz;4.4GHz;4.44GHz;4.48GHz;4.52GHz;4.56GHz;4.6GHz;4.64GHz;4.68GHz;4.72GHz;4.76GHz;4.8GHz;4.84GHz;4.88GHz;4.92GHz;4.96GHz;5GHz;5.04GHz;5.08GHz;5.12GHz;5.16GHz;5.2GHz;5.24GHz;5.28GHz;5.32GHz;5.36GHz;5.4GHz;5.44GHz;5.48GHz;5.52GHz;5.56GHz;5.6GHz;5.64GHz;5.68GHz;5.72GHz;5.76GHz;5.8GHz;5.84GHz;5.88GHz;5.92GHz;5.96GHz;6GHz;6.04GHz;6.08GHz;6.12GHz;6.16GHz;6.2GHz;6.24GHz;6.28GHz;6.32GHz;6.36GHz;6.4GHz;6.44GHz;6.48GHz;6.52GHz;6.56GHz;6.6GHz;6.64GHz;6.68GHz;6.72GHz;6.76GHz;6.8GHz;6.84GHz;6.88GHz;6.92GHz;6.96GHz;7GHz;7.04GHz;7.08GHz;7.12GHz;7.16GHz;7.2GHz;7.24GHz;7.28GHz;7.32GHz;7.36GHz;7.4GHz;7.44GHz;7.48GHz;7.52GHz;7.56GHz;7.6GHz;7.64GHz;7.68GHz;7.72GHz;7.76GHz;7.8GHz;7.84GHz;7.88GHz;7.92GHz;7.96GHz;8GHz;8.04GHz;8.08GHz;8.12GHz;8.16GHz;8.2GHz;8.24GHz;8.28GHz;8.32GHz;8.36GHz;8.4GHz;8.44GHz;8.48GHz;8.52GHz;8.56GHz;8.6GHz;8.64GHz;8.68GHz;8.72GHz;8.76GHz;8.8GHz;8.84GHz;8.88GHz;8.92GHz;8.96GHz;9GHz;9.04GHz;9.08GHz;9.12GHz;9.16GHz;9.2GHz;9.24GHz;9.28GHz;9.32GHz;9.36GHz;9.4GHz;9.44GHz;9.48GHz;9.52GHz;9.56GHz;9.6GHz;9.64GHz;9.68GHz;9.72GHz;9.76GHz;9.8GHz;9.84GHz;9.88GHz;9.92GHz;9.96GHz;10GHz;10.04GHz;10.08GHz;10.12GHz;10.16GHz;10.2GHz;10.24GHz;10.28GHz;10.32GHz;10.36GHz;10.4GHz;10.44GHz;10.48GHz;10.52GHz;10.56GHz;10.6GHz;10.64GHz;10.68GHz;10.72GHz;10.76GHz;10.8GHz;10.84GHz;10.88GHz;10.92GHz;10.96GHz;11GHz;11.04GHz;11.08GHz;11.12GHz;11.16GHz;11.2GHz;11.24GHz;11.28GHz;11.32GHz;11.36GHz;11.4GHz;11.44GHz;11.48GHz;11.52GHz;11.56GHz;11.6GHz;11.64GHz;11.68GHz;11.72GHz;11.76GHz;11.8GHz;11.84GHz;11.88GHz;11.92GHz;11.96GHz;12GHz;12.04GHz;12.08GHz;12.12GHz;12.16GHz;12.2GHz;12.24GHz;12.28GHz;12.32GHz;12.36GHz;12.4GHz;12.44GHz;12.48GHz;12.52GHz;12.56GHz;12.6GHz;12.64GHz;12.68GHz;12.72GHz;12.76GHz;12.8GHz;12.84GHz;12.88GHz;12.92GHz;12.96GHz;13GHz;13.04GHz;13.08GHz;13.12GHz;13.16GHz;13.2GHz;13.24GHz;13.28GHz;13.32GHz;13.36GHz;13.4GHz;13.44GHz;13.48GHz;13.52GHz;13.56GHz;13.6GHz;13.64GHz;13.68GHz;13.72GHz;13.76GHz;13.8GHz;13.84GHz;13.88GHz;13.92GHz;13.96GHz;14GHz;14.04GHz;14.08GHz;14.12GHz;14.16GHz;14.2GHz;14.24GHz;14.28GHz;14.32GHz;14.36GHz;14.4GHz;14.44GHz;14.48GHz;14.52GHz;14.56GHz;14.6GHz;14.64GHz;14.68GHz;14.72GHz;14.76GHz;14.8GHz;14.84GHz;14.88GHz;14.92GHz;14.96GHz;15GHz;15.04GHz;15.08GHz;15.12GHz;15.16GHz;15.2GHz;15.24GHz;15.28GHz;15.32GHz;15.36GHz;15.4GHz;15.44GHz;15.48GHz;15.52GHz;15.56GHz;15.6GHz;15.64GHz;15.68GHz;15.72GHz;15.76GHz;15.8GHz;15.84GHz;15.88GHz;15.92GHz;15.96GHz;16GHz;16.04GHz;16.08GHz;16.12GHz;16.16GHz;16.2GHz;16.24GHz;16.28GHz;16.32GHz;16.36GHz;16.4GHz;16.44GHz;16.48GHz;16.52GHz;16.56GHz;16.6GHz;16.64GHz;16.68GHz;16.72GHz;16.76GHz;16.8GHz;16.84GHz;16.88GHz;16.92GHz;16.96GHz;17GHz;17.04GHz;17.08GHz;17.12GHz;17.16GHz;17.2GHz;17.24GHz;17.28GHz;17.32GHz;17.36GHz;17.4GHz;17.44GHz;17.48GHz;17.52GHz;17.56GHz;17.6GHz;17.64GHz;17.68GHz;17.72GHz;17.76GHz;17.8GHz;17.84GHz;17.88GHz;17.92GHz;17.96GHz;18GHz;18.04GHz;18.08GHz;18.12GHz;18.16GHz;18.2GHz;18.24GHz;18.28GHz;18.32GHz;18.36GHz;18.4GHz;18.44GHz;18.48GHz;18.52GHz;18.56GHz;18.6GHz;18.64GHz;18.68GHz;18.72GHz;18.76GHz;18.8GHz;18.84GHz;18.88GHz;18.92GHz;18.96GHz;19GHz;19.04GHz;19.08GHz;19.12GHz;19.16GHz;19.2GHz;19.24GHz;19.28GHz;19.32GHz;19.36GHz;19.4GHz;19.44GHz;19.48GHz;19.52GHz;19.56GHz;19.6GHz;19.64GHz;19.68GHz;19.72GHz;19.76GHz;19.8GHz;19.84GHz;19.88GHz;19.92GHz;19.96GHz;20GHz'
+								Units='GHz'
+								Minimum=4000000000
+								Maximum=20000000000
+								Increment=20000000000
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='NormalizedDistance'
+								RegularSweep=1
+								Units=''
+								Minimum=0
+								Maximum=1
+								Increment=0.01
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Phi'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Theta'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Phase'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'Sweep'
+								Variable='a'
+								Column='22.86mm'
+								Units='mm'
+							$end 'Sweep'
+							$begin 'Sweep'
+								Variable='b'
+								Column='10.16mm'
+								Units='mm'
+							$end 'Sweep'
+							$begin 'Sweep'
+								Variable='l'
+								Column='100mm'
+								Units='mm'
+							$end 'Sweep'
+						$end 'Sweeps'
+						IsPortOnly=false
+					$end 'SimDataExtractor'
+				$end 'Solution'
+			$end 'SimSetup'
+			$begin 'Version ID Map'
+				V=2
+				$begin 'Setup'
+					N='Setup1'
+					V=0
+					Soln(N='AdaptivePass', V=0)
+					Soln(N='LastAdaptive', V=0)
+					Soln(N='Sweep', V=0)
+				$end 'Setup'
+				IQM=0
+			$end 'Version ID Map'
+			$begin 'ID Map'
+				$begin 'Setup'
+					N='Setup1'
+					I=14
+					Soln(N='AdaptivePass', I=15)
+					Soln(N='LastAdaptive', I=16)
+					Soln(N='Sweep', I=20)
+				$end 'Setup'
+			$end 'ID Map'
+			ValidationCacheHeader='HDR249B16860178756402014.tmp'
+		$end 'SolutionManager'
+		$begin 'UserDefinedSolutionMgr'
+			NextUniqueID=1000000
+			MoveBackwards=false
+		$end 'UserDefinedSolutionMgr'
+		$begin 'DatasetSolutionMgr'
+			NextUniqueID=2000000
+			MoveBackwards=false
+		$end 'DatasetSolutionMgr'
+		Notes=$begin_cdata$ $end_cdata$
+		$begin 'AnimationSetups'
+		$end 'AnimationSetups'
+		CacheHeaderFile='HDR262316860178756414018.tmp'
+	$end 'HFSSModel'
+	$begin 'DataInstances'
+		DesignEditor='TopLevel'
+		Refdes('0', 'U1')
+		$begin 'CompInstances'
+			$begin 'Compinst'
+				ID='0'
+				Status='Status'
+				CompName='HFSSDesign1'
+				GatesInUse()
+				$begin 'Properties'
+					TextProp('ID', 'SRID', '', '0')
+				$end 'Properties'
+			$end 'Compinst'
+		$end 'CompInstances'
+		$begin 'Instance'
+			DesignEditor='HFSSDesign1'
+			ID='0'
+			$begin 'HfssDesignInstance'
+				DesignInstanceID=1
+				$begin 'WindowPosition'
+					$begin 'EditorWindow'
+						Circuit(Editor3d(View('View Orientation Gadget'=1, WindowPos(5, -1, -1, -9, -38, 192, 192, 1632, 664), OrientationMatrix(0.0188343077898026, 0.0001803845516406, -0.00180597300641239, 0, 2.25478288484737e-06, 0.0188255347311497, 0.00190370180644095, 0, 0.00181495514698327, -0.00189522316213697, 0.0187386479228735, 0, -0.849770188331604, 0.268873989582062, -4.37790584564209, 1, 0, -1.32324206829071, -0.150119662284851, -0.111053876578808, 0.316922307014465, -1.43518447875977, 8.31713104248047), Drawings[1: 'Box1'], 'View Data'('Render Mode'=1, 'Show Ruler'=1, 'Coordinate Systems View Mode'=1, 'CS Triad View Mode'=0, 'Render Facets'=1, GridVisible=1, GridAutoAdjust=1, GridAutoExtents=1, GridType='Rect', GridStyle='Line', NumPixels=30, dXForGrid=2, dYForGrid=2, dZForGrid=2, dRForGrid=2, dThetaForGrid=10), ClipPlanes(ClipPlaneOptions(DisableWhenDrawingNewPlane=true, ForceOpqaueForUnclipped=false, ShowClipped=false, Transparency=0, HandleColor=16776960)))))
+					$end 'EditorWindow'
+				$end 'WindowPosition'
+				$begin 'ReportSetup'
+					$begin 'ReportManager'
+						$begin 'Reports'
+							$begin 'Gamma Plot1'
+								ReportID=5
+								ReportName='Gamma Plot1'
+								$begin 'TraceDef'
+									TraceDefinitionType='TraceDefinition'
+									$begin 'DesignSolnDefn'
+										$begin 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+											DesignID=0
+											SolutionID=20
+											$begin 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+												ReportType=0
+												SimValueContext(3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+											$end 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+										$end 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+									$end 'DesignSolnDefn'
+									ID=0
+									VersionID=5
+									Name='im(Gamma(port1:1))'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(port1:1))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									$begin 'PointsetDefinition'
+										$begin 'SubsweepDefParamsContainer'
+											$begin '0'
+												SubsweepType='Specifiable'
+												SubsweepChoiceType='All'
+												SweepVariableName='Freq'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '0'
+											$begin '1'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='a'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '1'
+											$begin '2'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='b'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '2'
+											$begin '3'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='l'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '3'
+										$end 'SubsweepDefParamsContainer'
+										FamilyBlock()
+									$end 'PointsetDefinition'
+									DesignInstanceID=1
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='TraceDefinition'
+									$begin 'DesignSolnDefn'
+										$begin 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+											DesignID=0
+											SolutionID=20
+											$begin 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+												ReportType=0
+												SimValueContext(3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+											$end 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+										$end 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+									$end 'DesignSolnDefn'
+									ID=1
+									VersionID=6
+									Name='im(Gamma(port1:2))'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(port1:2))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									$begin 'PointsetDefinition'
+										$begin 'SubsweepDefParamsContainer'
+											$begin '0'
+												SubsweepType='Specifiable'
+												SubsweepChoiceType='All'
+												SweepVariableName='Freq'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '0'
+											$begin '1'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='a'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '1'
+											$begin '2'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='b'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '2'
+											$begin '3'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='l'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '3'
+										$end 'SubsweepDefParamsContainer'
+										FamilyBlock()
+									$end 'PointsetDefinition'
+									DesignInstanceID=1
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='TraceDefinition'
+									$begin 'DesignSolnDefn'
+										$begin 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+											DesignID=0
+											SolutionID=20
+											$begin 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+												ReportType=0
+												SimValueContext(3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+											$end 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+										$end 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+									$end 'DesignSolnDefn'
+									ID=2
+									VersionID=7
+									Name='im(Gamma(port1:3))'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(port1:3))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									$begin 'PointsetDefinition'
+										$begin 'SubsweepDefParamsContainer'
+											$begin '0'
+												SubsweepType='Specifiable'
+												SubsweepChoiceType='All'
+												SweepVariableName='Freq'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '0'
+											$begin '1'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='a'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '1'
+											$begin '2'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='b'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '2'
+											$begin '3'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='l'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '3'
+										$end 'SubsweepDefParamsContainer'
+										FamilyBlock()
+									$end 'PointsetDefinition'
+									DesignInstanceID=1
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='TraceDefinition'
+									$begin 'DesignSolnDefn'
+										$begin 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+											DesignID=0
+											SolutionID=20
+											$begin 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+												ReportType=0
+												SimValueContext(3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+											$end 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+										$end 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+									$end 'DesignSolnDefn'
+									ID=3
+									VersionID=8
+									Name='im(Gamma(port1:4))'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(port1:4))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									$begin 'PointsetDefinition'
+										$begin 'SubsweepDefParamsContainer'
+											$begin '0'
+												SubsweepType='Specifiable'
+												SubsweepChoiceType='All'
+												SweepVariableName='Freq'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '0'
+											$begin '1'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='a'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '1'
+											$begin '2'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='b'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '2'
+											$begin '3'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='l'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '3'
+										$end 'SubsweepDefParamsContainer'
+										FamilyBlock()
+									$end 'PointsetDefinition'
+									DesignInstanceID=1
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='TraceDefinition'
+									$begin 'DesignSolnDefn'
+										$begin 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+											DesignID=0
+											SolutionID=20
+											$begin 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+												ReportType=0
+												SimValueContext(3, 0, 2, 0, false, false, -1, 1, 0, 1, 1, '', 0, 0)
+											$end 'REPORT_TYPE_SIM_VALUE_CONTEXT'
+										$end 'DESIGN_SOLUTION_SIM_VALUE_CONTEXT'
+									$end 'DesignSolnDefn'
+									ID=4
+									VersionID=9
+									Name='im(Gamma(port1:5))'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(port1:5))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									$begin 'PointsetDefinition'
+										$begin 'SubsweepDefParamsContainer'
+											$begin '0'
+												SubsweepType='Specifiable'
+												SubsweepChoiceType='All'
+												SweepVariableName='Freq'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '0'
+											$begin '1'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='a'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '1'
+											$begin '2'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='b'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '2'
+											$begin '3'
+												SubsweepType='Regular'
+												SubsweepChoiceType='Nominal'
+												SweepVariableName='l'
+												AllowSelecteValues=true
+												SweepHasConsistentValues=true
+											$end '3'
+										$end 'SubsweepDefParamsContainer'
+										FamilyBlock()
+									$end 'PointsetDefinition'
+									DesignInstanceID=1
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='ImportedTraceDefinition'
+									ID=6
+									VersionID=0
+									Name='im(Gamma(Port1:1))_1'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(Port1:1))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									SourceDescription='C:\\Users\\Joel Sam\\Desktop\\Gamma Plot1.csv'
+									$begin 'TraceData'
+										TraceDefID=6
+										$begin 'CurvesInfo'
+											'0'('', 401, 0)
+										$end 'CurvesInfo'
+										SurfsInfo[0:]
+										SurfNames[0:]
+										$begin 'ColsBlock'
+											$begin '0'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A51788017880956095'
+												ColumnDataFileMode='B'
+											$end '0'
+											$begin '1'
+												ParameterType='DoubleParam'
+												Units=''
+												ColumnDataFile='21A51788017880956096'
+												ColumnDataFileMode='B'
+											$end '1'
+										$end 'ColsBlock'
+										$begin 'PrimarySweepInfo'
+											PrimarySweepName='Freq'
+											$begin 'PrimarySweepCol'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A51788017880956097'
+												ColumnDataFileMode='B'
+											$end 'PrimarySweepCol'
+										$end 'PrimarySweepInfo'
+									$end 'TraceData'
+									IsDbAppliedYValues=false
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='ImportedTraceDefinition'
+									ID=7
+									VersionID=0
+									Name='im(Gamma(Port1:2))_1'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(Port1:2))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									SourceDescription='C:\\Users\\Joel Sam\\Desktop\\Gamma Plot1.csv'
+									$begin 'TraceData'
+										TraceDefID=7
+										$begin 'CurvesInfo'
+											'0'('', 401, 0)
+										$end 'CurvesInfo'
+										SurfsInfo[0:]
+										SurfNames[0:]
+										$begin 'ColsBlock'
+											$begin '0'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A51788017880956098'
+												ColumnDataFileMode='B'
+											$end '0'
+											$begin '1'
+												ParameterType='DoubleParam'
+												Units=''
+												ColumnDataFile='21A51788017880956099'
+												ColumnDataFileMode='B'
+											$end '1'
+										$end 'ColsBlock'
+										$begin 'PrimarySweepInfo'
+											PrimarySweepName='Freq'
+											$begin 'PrimarySweepCol'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A517880178809560910'
+												ColumnDataFileMode='B'
+											$end 'PrimarySweepCol'
+										$end 'PrimarySweepInfo'
+									$end 'TraceData'
+									IsDbAppliedYValues=false
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='ImportedTraceDefinition'
+									ID=8
+									VersionID=0
+									Name='im(Gamma(Port1:3))_1'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(Port1:3))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									SourceDescription='C:\\Users\\Joel Sam\\Desktop\\Gamma Plot1.csv'
+									$begin 'TraceData'
+										TraceDefID=8
+										$begin 'CurvesInfo'
+											'0'('', 401, 0)
+										$end 'CurvesInfo'
+										SurfsInfo[0:]
+										SurfNames[0:]
+										$begin 'ColsBlock'
+											$begin '0'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A517880178809560911'
+												ColumnDataFileMode='B'
+											$end '0'
+											$begin '1'
+												ParameterType='DoubleParam'
+												Units=''
+												ColumnDataFile='21A517880178809560912'
+												ColumnDataFileMode='B'
+											$end '1'
+										$end 'ColsBlock'
+										$begin 'PrimarySweepInfo'
+											PrimarySweepName='Freq'
+											$begin 'PrimarySweepCol'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A517880178809560913'
+												ColumnDataFileMode='B'
+											$end 'PrimarySweepCol'
+										$end 'PrimarySweepInfo'
+									$end 'TraceData'
+									IsDbAppliedYValues=false
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='ImportedTraceDefinition'
+									ID=9
+									VersionID=0
+									Name='im(Gamma(Port1:4))_1'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(Port1:4))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									SourceDescription='C:\\Users\\Joel Sam\\Desktop\\Gamma Plot1.csv'
+									$begin 'TraceData'
+										TraceDefID=9
+										$begin 'CurvesInfo'
+											'0'('', 401, 0)
+										$end 'CurvesInfo'
+										SurfsInfo[0:]
+										SurfNames[0:]
+										$begin 'ColsBlock'
+											$begin '0'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A517880178809560914'
+												ColumnDataFileMode='B'
+											$end '0'
+											$begin '1'
+												ParameterType='DoubleParam'
+												Units=''
+												ColumnDataFile='21A517880178809560915'
+												ColumnDataFileMode='B'
+											$end '1'
+										$end 'ColsBlock'
+										$begin 'PrimarySweepInfo'
+											PrimarySweepName='Freq'
+											$begin 'PrimarySweepCol'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A517880178809560916'
+												ColumnDataFileMode='B'
+											$end 'PrimarySweepCol'
+										$end 'PrimarySweepInfo'
+									$end 'TraceData'
+									IsDbAppliedYValues=false
+								$end 'TraceDef'
+								$begin 'TraceDef'
+									TraceDefinitionType='ImportedTraceDefinition'
+									ID=10
+									VersionID=0
+									Name='im(Gamma(Port1:5))_1'
+									TieNameToExpr=true
+									$begin 'Components'
+										$begin 'TraceComponentDefinition'
+											Expr='Freq'
+										$end 'TraceComponentDefinition'
+										$begin 'TraceComponentDefinition'
+											Expr='im(Gamma(Port1:5))'
+										$end 'TraceComponentDefinition'
+									$end 'Components'
+									$begin 'ExtendedTraceInfo'
+										NumPoints=0
+										TraceType=0
+										Offset=0
+										XLabel=''
+										SamplingPeriod='0'
+										SamplingPeriodOffset='0'
+										AutoDelay=true
+										DelayValue='0ps'
+										AutoCompCrossAmplitude=true
+										CrossingAmplitude='0mV'
+										YAxis=1
+										AutoCompEyeMeasurementPoint=true
+										EyeMeasurementPoint='0ps'
+										EyePamLow()
+										EyePamVRef()
+										EyePamHigh()
+										EyePamNames()
+										EyePamStrictVRef=false
+									$end 'ExtendedTraceInfo'
+									$begin 'TraceFamiliesDisplayDefinition'
+										DisplayFamiliesType='DisplayAll'
+									$end 'TraceFamiliesDisplayDefinition'
+									SourceDescription='C:\\Users\\Joel Sam\\Desktop\\Gamma Plot1.csv'
+									$begin 'TraceData'
+										TraceDefID=10
+										$begin 'CurvesInfo'
+											'0'('', 401, 0)
+										$end 'CurvesInfo'
+										SurfsInfo[0:]
+										SurfNames[0:]
+										$begin 'ColsBlock'
+											$begin '0'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A517880178809560917'
+												ColumnDataFileMode='B'
+											$end '0'
+											$begin '1'
+												ParameterType='DoubleParam'
+												Units=''
+												ColumnDataFile='21A517880178809560918'
+												ColumnDataFileMode='B'
+											$end '1'
+										$end 'ColsBlock'
+										$begin 'PrimarySweepInfo'
+											PrimarySweepName='Freq'
+											$begin 'PrimarySweepCol'
+												ParameterType='DoubleParam'
+												Units='GHz'
+												ColumnDataFile='21A517880178809560919'
+												ColumnDataFileMode='B'
+											$end 'PrimarySweepCol'
+										$end 'PrimarySweepInfo'
+									$end 'TraceData'
+									IsDbAppliedYValues=false
+								$end 'TraceDef'
+							$end 'Gamma Plot1'
+						$end 'Reports'
+						NextUniqueID=11
+						MoveBackwards=false
+						$begin 'NextVersID'
+							NextUniqueID=15
+							MoveBackwards=false
+						$end 'NextVersID'
+					$end 'ReportManager'
+					$begin 'Reports'
+						$begin 'Gamma Plot1'
+							ReportID=5
+							$begin 'Report2D'
+								name='Gamma Plot1'
+								ReportID=5
+								ReportType=0
+								DisplayType=1
+								Title=''
+								Domain=''
+								$begin 'Migration'
+									MigVersion(1, 0, '2021R1 mig(1.0)')
+								$end 'Migration'
+								$begin 'Graph2DsV2'
+									$begin 'Graph2D'
+										TraceDefID=0
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=1
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=2
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=3
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=4
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=6
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=7
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=8
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=9
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+									$begin 'Graph2D'
+										TraceDefID=10
+										Type='Continuous'
+										Axis='Y1'
+									$end 'Graph2D'
+								$end 'Graph2DsV2'
+								$begin 'PlotDisplayDataManager'
+									NextUniqueID=77
+									MoveBackwards=false
+									$begin 'PlotHeaderDataSource'
+										CompanyName=''
+										ShowDesignName=true
+										ProjectFileName=''
+										ShowAnsysLogo=true
+									$end 'PlotHeaderDataSource'
+									StockNameIDMap(AxisX=6, AxisY1=7, AxisY10=16, AxisY11=17, AxisY12=18, AxisY13=19, AxisY14=20, AxisY15=21, AxisY16=22, AxisY17=23, AxisY18=24, AxisY19=25, AxisY2=8, AxisY20=26, AxisY3=9, AxisY4=10, AxisY5=11, AxisY6=12, AxisY7=13, AxisY8=14, AxisY9=15, Grid=27, Header=0, Legend=3, MarkerLegend=59, XYHorizScroller=5)
+									$begin 'SourceList'
+										$begin 'ListItem'
+											$begin 'MarkerDataSource'
+												MarkerID=67
+												MarkerName='m1'
+												AttachedToDrawing=true
+												CurveID=45
+												CurveDefinition='Cartesian'
+												PrimarySweepValue='4.52GHz'
+											$end 'MarkerDataSource'
+										$end 'ListItem'
+										$begin 'ListItem'
+											$begin 'MarkerDataSource'
+												MarkerID=69
+												MarkerName='m2'
+												AttachedToDrawing=true
+												CurveID=55
+												CurveDefinition='Cartesian'
+												PrimarySweepValue='9.08GHz'
+											$end 'MarkerDataSource'
+										$end 'ListItem'
+										$begin 'ListItem'
+											$begin 'MarkerDataSource'
+												MarkerID=71
+												MarkerName='m3'
+												AttachedToDrawing=true
+												CurveID=41
+												CurveDefinition='Cartesian'
+												PrimarySweepValue='10.2GHz'
+											$end 'MarkerDataSource'
+										$end 'ListItem'
+										$begin 'ListItem'
+											$begin 'MarkerDataSource'
+												MarkerID=73
+												MarkerName='m4'
+												AttachedToDrawing=true
+												CurveID=43
+												CurveDefinition='Cartesian'
+												PrimarySweepValue='11.16GHz'
+											$end 'MarkerDataSource'
+										$end 'ListItem'
+										$begin 'ListItem'
+											$begin 'MarkerDataSource'
+												MarkerID=75
+												MarkerName='m5'
+												AttachedToDrawing=true
+												CurveID=43
+												CurveDefinition='Cartesian'
+												PrimarySweepValue='11.16GHz'
+											$end 'MarkerDataSource'
+										$end 'ListItem'
+									$end 'SourceList'
+									Version='17.0:20150830'
+									$begin 'DocAttributes'
+										$begin 'PlotAttributeStoreMap'
+										$end 'PlotAttributeStoreMap'
+									$end 'DocAttributes'
+									$begin 'DisplayTypeAttributes'
+										$begin 'PlotAttributeStoreMap'
+											$begin 'MainMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=27
+													$begin 'CartesianGridDescAttribute'
+														ShowXMinor=true
+														ShowYMinor=true
+														ShowXMajor=true
+														ShowYMajor=true
+														ShowBorder=true
+													$end 'CartesianGridDescAttribute'
+												$end 'SubMapItem'
+											$end 'MainMapItem'
+											$begin 'MainMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=37
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=39
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=41
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=43
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=45
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=47
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=49
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=51
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=53
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=55
+													$begin 'CurveCartesianAttribute'
+														YAxis='Y1'
+													$end 'CurveCartesianAttribute'
+												$end 'SubMapItem'
+											$end 'MainMapItem'
+											$begin 'MainMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=37
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=237, G=28, B=36)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='HollowHorizontalLeftTriangle'
+														SymbolColor(R=155, G=93, B=112)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=39
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=0, G=255, B=0)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='Circle'
+														SymbolColor(R=128, G=158, B=173)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=41
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=0, G=181, B=255)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='HollowVerticalDownTriangle'
+														SymbolColor(R=79, G=17, B=25)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=43
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=247, G=147, B=30)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='VerticalEllipse'
+														SymbolColor(R=125, G=155, B=61)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=45
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=0, G=255, B=255)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='HollowVerticalEllipse'
+														SymbolColor(R=198, G=156, B=109)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=47
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=0, G=146, B=69)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='VerticalDownTriangle'
+														SymbolColor(R=102, G=102, B=102)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=49
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=255, G=0, B=255)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='HollowCircle'
+														SymbolColor(R=0, G=0, B=255)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=51
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=0, G=0, B=255)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='HorizontalLeftTriangle'
+														SymbolColor(R=255, G=0, B=255)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=53
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=102, G=102, B=102)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='HollowHorizontalLeftTriangle'
+														SymbolColor(R=0, G=146, B=69)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=55
+													$begin 'CurveRenderAttribute'
+														$begin 'LineRenderAttribute'
+															LineStyle='Solid'
+															LineWidth=3
+															ColorVersion=1
+															LineColor(R=198, G=156, B=109)
+														$end 'LineRenderAttribute'
+														TraceType='Continuous'
+														SymbolType='Circle'
+														SymbolColor(R=0, G=255, B=255)
+														ShowSymbols=false
+														SymbolFrequency=15
+														ShowArrows=false
+													$end 'CurveRenderAttribute'
+												$end 'SubMapItem'
+											$end 'MainMapItem'
+											$begin 'MainMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=0
+													$begin 'HeaderRenderAttribute'
+														$begin 'TitleFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=14
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TitleFont'
+														$begin 'SubtitleFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=10
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'SubtitleFont'
+													$end 'HeaderRenderAttribute'
+												$end 'SubMapItem'
+											$end 'MainMapItem'
+											$begin 'MainMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=3
+													$begin 'LegendRenderAttribute'
+														$begin 'LegendTableAttrib'
+															$begin 'TableRenderAttribute'
+																$begin 'TableFontAttrib'
+																	$begin 'FontAttribute'
+																		$begin 'Font'
+																			HeightInPts=8
+																			Width=0
+																			Escapement=0
+																			Orientation=0
+																			Weight=400
+																			Italic=0
+																			Underline=0
+																			StrikeOut=0
+																			CharSet=0
+																			OutPrecision=7
+																			ClipPrecision=48
+																			Quality=6
+																			PitchAndFamily=0
+																			FaceName='Arial'
+																		$end 'Font'
+																		ColorVersion=1
+																	$end 'FontAttribute'
+																$end 'TableFontAttrib'
+																$begin 'TableTitleFontAttrib'
+																	$begin 'FontAttribute'
+																		$begin 'Font'
+																			HeightInPts=8
+																			Width=0
+																			Escapement=0
+																			Orientation=0
+																			Weight=400
+																			Italic=0
+																			Underline=0
+																			StrikeOut=0
+																			CharSet=0
+																			OutPrecision=7
+																			ClipPrecision=48
+																			Quality=6
+																			PitchAndFamily=0
+																			FaceName='Arial'
+																		$end 'Font'
+																		ColorVersion=1
+																	$end 'FontAttribute'
+																$end 'TableTitleFontAttrib'
+																TableBorderLineWidth=1
+																ColorVersion=1
+																TableGridLineWidth=1
+																TableGridLineColor=12632256
+																ColorVersion=1
+																TableHeaderBackgroundColor=14408667
+															$end 'TableRenderAttribute'
+														$end 'LegendTableAttrib'
+														LegendName=''
+														ShowTraceName=true
+														ShowSolutionName=true
+														ShowVariationKey=true
+														FileNameDisplayModeInVariationKey=0
+														DockMode='None'
+													$end 'LegendRenderAttribute'
+												$end 'SubMapItem'
+											$end 'MainMapItem'
+											$begin 'MainMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=6
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=7
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=8
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=9
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=10
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=11
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=12
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=13
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=14
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=15
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=16
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=17
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=18
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=19
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=20
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=21
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=22
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=23
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=24
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=25
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+												$begin 'SubMapItem'
+													DataSourceID=26
+													$begin 'LineAxisRenderAttribute'
+														DecimalFieldWidth=3
+														DecimalFieldPrecision=2
+														ManualTitle=''
+														ColorVersion=1
+														MinScale=0
+														MaxScale=1
+														TickSpacing=1
+														ManualUnits=false
+														Units='mm'
+														AxisScale='Linear'
+														NumberFormat='Auto'
+														$begin 'TextFont'
+															$begin 'FontAttribute'
+																$begin 'Font'
+																	HeightInPts=9
+																	Width=0
+																	Escapement=0
+																	Orientation=0
+																	Weight=400
+																	Italic=0
+																	Underline=0
+																	StrikeOut=0
+																	CharSet=0
+																	OutPrecision=7
+																	ClipPrecision=48
+																	Quality=6
+																	PitchAndFamily=0
+																	FaceName='Arial'
+																$end 'Font'
+																ColorVersion=1
+															$end 'FontAttribute'
+														$end 'TextFont'
+														InfMapMode=false
+														InfMapValue=1.79769313486232e+306
+														AutoRangeMin=true
+														AutoRangeMax=true
+														AutoSpacing=true
+														kNumMinorDivisions=5
+														ShowAxisTitle=true
+														ShowAxisUnits=true
+														vwm='FullWnd'
+														viewWndWd=#nan
+														ActivateMargins=true
+														MarginPercent=0
+														NeverCollapse=false
+														AxisStripes=true
+													$end 'LineAxisRenderAttribute'
+												$end 'SubMapItem'
+											$end 'MainMapItem'
+										$end 'PlotAttributeStoreMap'
+									$end 'DisplayTypeAttributes'
+									$begin 'DocDefaultAttributes'
+										$begin 'PlotAttributeStoreMap'
+										$end 'PlotAttributeStoreMap'
+									$end 'DocDefaultAttributes'
+									$begin 'PerViewPlotAttributeStoreMap'
+										$begin 'MapItem'
+											ItemID=66
+											$begin 'PlotAttributeStoreMap'
+												$begin 'MainMapItem'
+													$begin 'SubMapItem'
+														DataSourceID=2
+														$begin 'BasicLayoutAttribute'
+															$begin 'LayoutRect'
+																Top=606
+																Left=1459
+																Bottom=9853
+																Right=8933
+															$end 'LayoutRect'
+														$end 'BasicLayoutAttribute'
+													$end 'SubMapItem'
+													$begin 'SubMapItem'
+														DataSourceID=28
+														$begin 'BasicLayoutAttribute'
+															$begin 'LayoutRect'
+																Top=606
+																Left=1459
+																Bottom=9853
+																Right=8933
+															$end 'LayoutRect'
+														$end 'BasicLayoutAttribute'
+													$end 'SubMapItem'
+													$begin 'SubMapItem'
+														DataSourceID=35
+														$begin 'BasicLayoutAttribute'
+															$begin 'LayoutRect'
+																Top=75
+																Left=75
+																Bottom=9925
+																Right=1219
+															$end 'LayoutRect'
+														$end 'BasicLayoutAttribute'
+													$end 'SubMapItem'
+												$end 'MainMapItem'
+												$begin 'MainMapItem'
+													$begin 'SubMapItem'
+														DataSourceID=31
+														$begin 'CartesianAxisLayoutAttribute'
+															$begin 'AxisRect'
+																Top=75
+																Left=8933
+																Bottom=9925
+																Right=9925
+															$end 'AxisRect'
+															$begin 'GridRect'
+																Top=606
+																Left=1459
+																Bottom=9853
+																Right=8933
+															$end 'GridRect'
+															AxisCollapsed=false
+															AxisExpandCollapseByUser=false
+														$end 'CartesianAxisLayoutAttribute'
+													$end 'SubMapItem'
+													$begin 'SubMapItem'
+														DataSourceID=32
+														$begin 'CartesianAxisLayoutAttribute'
+															$begin 'AxisRect'
+																Top=75
+																Left=1459
+																Bottom=606
+																Right=8933
+															$end 'AxisRect'
+															$begin 'GridRect'
+																Top=606
+																Left=1459
+																Bottom=9853
+																Right=8933
+															$end 'GridRect'
+															AxisCollapsed=false
+															AxisExpandCollapseByUser=false
+														$end 'CartesianAxisLayoutAttribute'
+													$end 'SubMapItem'
+												$end 'MainMapItem'
+												$begin 'MainMapItem'
+													$begin 'SubMapItem'
+														DataSourceID=2
+														$begin 'CartesianCurveGroupLayoutAttribute'
+															X_spc=2000000000
+															X_fwd=2
+															X_fpr=0
+															Y1_spc=100
+															Y1_fwd=3
+															Y1_fpr=0
+														$end 'CartesianCurveGroupLayoutAttribute'
+													$end 'SubMapItem'
+												$end 'MainMapItem'
+												$begin 'MainMapItem'
+													$begin 'SubMapItem'
+														DataSourceID=4
+														$begin 'DockableOverlayLayoutAttribute'
+															$begin 'Dock_0'
+																$begin 'OverlayLayoutAttribute'
+																	$begin 'BoundingRect'
+																		Top=4850
+																		Left=1319
+																		Bottom=9850
+																		Right=8819
+																	$end 'BoundingRect'
+																	ModifySize=false
+																	ModifyPosition=false
+																$end 'OverlayLayoutAttribute'
+															$end 'Dock_0'
+															$begin 'Dock_1'
+																$begin 'OverlayLayoutAttribute'
+																	$begin 'BoundingRect'
+																		Top=5000
+																		Left=0
+																		Bottom=10000
+																		Right=10000
+																	$end 'BoundingRect'
+																	ModifySize=false
+																	ModifyPosition=false
+																$end 'OverlayLayoutAttribute'
+															$end 'Dock_1'
+															$begin 'Dock_2'
+																$begin 'OverlayLayoutAttribute'
+																	$begin 'BoundingRect'
+																		Top=0
+																		Left=0
+																		Bottom=5000
+																		Right=10000
+																	$end 'BoundingRect'
+																	ModifySize=false
+																	ModifyPosition=false
+																$end 'OverlayLayoutAttribute'
+															$end 'Dock_2'
+														$end 'DockableOverlayLayoutAttribute'
+													$end 'SubMapItem'
+												$end 'MainMapItem'
+												$begin 'MainMapItem'
+													$begin 'SubMapItem'
+														DataSourceID=60
+														$begin 'OverlayLayoutAttribute'
+															$begin 'BoundingRect'
+																Top=75
+																Left=75
+																Bottom=4075
+																Right=4075
+															$end 'BoundingRect'
+															ModifySize=false
+															ModifyPosition=false
+														$end 'OverlayLayoutAttribute'
+													$end 'SubMapItem'
+												$end 'MainMapItem'
+											$end 'PlotAttributeStoreMap'
+											PlotType=1
+										$end 'MapItem'
+									$end 'PerViewPlotAttributeStoreMap'
+									IsViewAttribServer=false
+									ViewID=-1
+									$begin 'SourceIDMap'
+										IDMapItem(0, 0, -1, 37)
+										IDMapItem(1, 0, -1, 39)
+										IDMapItem(2, 0, -1, 41)
+										IDMapItem(3, 0, -1, 43)
+										IDMapItem(4, 0, -1, 45)
+										IDMapItem(6, 0, -1, 47)
+										IDMapItem(7, 0, -1, 49)
+										IDMapItem(8, 0, -1, 51)
+										IDMapItem(9, 0, -1, 53)
+										IDMapItem(10, 0, -1, 55)
+									$end 'SourceIDMap'
+									$begin 'TraceCharacteristicsMgr'
+									$end 'TraceCharacteristicsMgr'
+									$begin 'CartesianXMarkerManager'
+										RefMarkerID=-1
+										CurrentMarkerID=-1
+										$begin 'ReferenceCurves'
+										$end 'ReferenceCurves'
+									$end 'CartesianXMarkerManager'
+									$begin 'CartesianYMarkerManager'
+									$end 'CartesianYMarkerManager'
+									XAxisStackID=-1
+									$begin 'AllTransSrcDwg'
+										$begin 'PT'
+											ID=1
+											TransSrcDwg(-1, 0, 35, 3, 4, 6, 31, 7, 32, 27, 28, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76)
+										$end 'PT'
+									$end 'AllTransSrcDwg'
+									$begin 'AllPtSVID'
+										PtID(1, -1, 2)
+									$end 'AllPtSVID'
+								$end 'PlotDisplayDataManager'
+							$end 'Report2D'
+						$end 'Gamma Plot1'
+					$end 'Reports'
+					$begin 'ReportsWindowInfoList'
+						$begin 'Gamma Plot1'
+							ReportID=5
+							$begin 'WindowInfoList'
+							$end 'WindowInfoList'
+						$end 'Gamma Plot1'
+					$end 'ReportsWindowInfoList'
+				$end 'ReportSetup'
+				$begin 'Properties'
+				$end 'Properties'
+				$begin 'UserDefinedDocument'
+					$begin 'Data'
+					$end 'Data'
+				$end 'UserDefinedDocument'
+			$end 'HfssDesignInstance'
+		$end 'Instance'
+		$begin 'SODInfo'
+		$end 'SODInfo'
+	$end 'DataInstances'
+	$begin 'WBSystemIDToDesignInstanceIDMap'
+	$end 'WBSystemIDToDesignInstanceIDMap'
+	$begin 'WBSysIDSysDetails'
+	$end 'WBSysIDSysDetails'
+	$begin 'WBConnIDConnDetails'
+	$end 'WBConnIDConnDetails'
+	$begin 'WBMaterialGuidDetails'
+		WBMaterialGuidMap()
+	$end 'WBMaterialGuidDetails'
+	$begin 'MinervaProjectSettingsBlk'
+		MinervaRemoteFilePath=''
+		FolderContainerString=''
+	$end 'MinervaProjectSettingsBlk'
+$end 'AnsoftProject'
+$begin 'AllReferencedFilesForProject'
+$begin 'DesignInst_1.setup/TraceDataFolder'
+NumFiles= 15
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560910
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560911
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560912
+BIN000000003208
+        Y(„¹Iùô»=f5PÅ¼ÑÃ=/	N¼ŒÓ‹†¼›’•âÖ¼C‚àYt ¼Ï™yb=¼Q/Ä5C ¼[TdŽÛgü»u¸,Ü¯6ô»XYO*Æç»›…¤J˜Î»?fG¯Í;ºÀþ:<pä;=Zôiï;jÝïó;#¸:{‹Îö;ì<7”PCø;€­ïÚ^Mø;¾,-ÜÂ÷ö;{%9ƒXô;xAé´ð;¥)aç;,){1¹¹Ø;        @óÕ¸Ú»õ-aéÏ;ê»?3{ò~ó»‚æL¼sZù»»¤i)‰]þ»g{½4¼µ­­:¼«ìKZPc¼ù&iÊrY¼aÐC·ý»ÿrµ(4õ»¿ö†a‡»à»Q2)’ýÇã;Q-‰¿•<Äv~Ë<¸®úöª<^°ù¯¦'<OÝ§ ¥2<º_myp><BËSíÔ•K<e¶>Âqm`<äìÖÛp.Œ<·ÁïÂ…<b²5–OB<        š¾n:À¼”!¢*Pü¼Ä©®ô‰”¼l1Vêø›¼.Â5¡U×¼ÉìÈì÷Fþ»eWŽ8Õê»        ¯?¸Á â;œ ´Ë„é;¨ñz»-‘ä;r^(=!È;        ÑW¤W‚HÝ;        Gt."§×æ;ee:4Õ[ù;        [³>* ´g<Îž>çî/&<Æ¡>ÇX­<{©·?0I<ÍPP<AìF¿!Œ<        YC‹ôÅjÃ;BãS×)“ì»é ì›Mrù»b>"
+Xù»        BODKµ[<Ï. gÒÇ;<ë±G…‚ëf<CsñJiÀ<âf1†¿^<æU9‡€<<xWÄY!H<˜§PÎ*øõ»Ìã_>ê[¼F¶<mµ´¼%¦óbÇx"¼ÿ¤S#Ê#¼kÝþv1$¼©OMÒ×è#¼¦%‹8#¼$íÊ EÙ!¼]àG ¼‘MIiñ¼Ý–TSö ¼        „7Z@ïÅ¼©Ë6A7Œ	¼F¬k†Í¼¿x†#¯ö»ÃwãWæ»ëÛ<"ãÕ¾»¶	’·FÓ;8~ÐÈ+ëá;¨è¶På;Éë½H^jã;-=ë)rÛ;‘?Áû—&Ä;ÎÌlíÄ»ƒáér¸Þ»¯ò$r1^ç»À‹´š"ë»’&#”Í’è»ñg¥ÞÜÛ»MESÍ)Ç;ò\¬Añ;×–A)½<•oüx¸W	<žÕºèÑø<êú¶Sø<        šQ¡* F¼7õ§8¼ ¦%½K¼¤H{\¼?‡'b9Ík¼p1+oÃz¼’°N9Š¼ùGºç0›¼ê_îj„Ø¯¼7juÈ¼‹ß¾Öõ¼¶ÅYÑuš½ÙÐª¶ˆ©Þ¼òµÅ>úÅÅ¼,ð}H Ñ¶¼BªÒO9¬¼¾p&›Gõ¢¼Â$xËAƒš¼ú¬?Ã’¼lÚ=8Š¼ Oaì‹¼ƒÙÐ¶…Qu¼=O#
+Ld¼Èè‹SŒ=0¼        #Ùf³h<±¬Tãp<Í%Þþt<ÕøÕÆ[øu<°=¼òó‹v<¢ÐHH}Ñu<UyØÈËs</”x,g~p<>~ú<íg<ƒèÌ}Y<Ü¡F8÷¼äMùÈ;`¼Õ3/}${p¼>ÖÅž„Ry¼e¬Vc-¼áÏ‘É…¼Bà&[Ê‰¼Gu›1-{¼ÑªRn;;¼Fµ!a?‘¼Jew5~«‘¼wßý¨b‘¼$èÊK¼ú2W¶{¦Œ¼        \)¼~¼zzNgh¼è½‹ÅÝdb<V*=
+€<b3=n±Œ‹<ë_CÂì
+“<•¢<F%—<³J ¯b<™<jHÛš’J˜<u
+y)W“<ic¤ÍË€<Wú¹9›‚¼Yî¼Ã³¡¼*ÃTÿFÌ±¼UE1îàf½¼*ÕË6lÞÅ¼*HÅ­NÎ¼;ª×¦ÛÓ¼9®)ã¾Ø¼“HHÜ LÝ¼ž</7Xà¼§äy°Öà¼ç£b˜rÞ¼•ÁkÔ¼        ÙLNxXÙ>dW„:¯ï>›#¼^>PÎ%×Tl>õÚVÙyÇ>¦uAÉnâ
+>°+.[B>+Új²Vqÿ=‡*B õ=#@ÝßÍOë=6ÔÐÙÞ=‚hYñ¼iÍ=†èÜ4ûÌ³=        	XFãœ½C#Á<½HJSVÜ’½×Ã×•x½þ·°ÆZ=Ë6Ç_ôq=ÙE>›ô}n=³FŠ*‹]=|‚w]3=j“#àÒ$½                                                p³J=ŠÒqðwÌJ=¥¯CP*÷E½èÌi:›j½-mÖ–p½        U°{£cóp=º¥à‰‘½7+øT§¾½) ºRŸ:Ú½”7È÷rÖï½8u\Ò%_þ½=ë4‹y3¾Ìé<s–@¾\‚K4â¾ŠËò[jß½ÅÇ(Ø½ÁåÍpˆ+¾Múö,š’P¾0…Û	i¾ME*<>ç|¾5£åÆXÓŠ¾×ÝÆÇ“¾X-A¸^5•¾Ó÷fbÑ‡¾ÃÇï7Q>EI!ÍÎº£¾Ë#÷{æÑ¾MqR„mí¾RïˆÓü¾Åòfœ#Éî¾ø-wŽ¼‡?°þþ²RÌ3?ÉwöÍÂØ1?ý€Iƒ5¿	l~EÍ4D?5žðxTR~¿        ²²ÿzP^!@§>˜lc8@à$,¥:³@@·ì’<D@ ä\Å>G@•#ü?êI@2Ýœ2WL@^¹Ó,‚”N@ãþsðýUP@öAq=RQ@8†¹ØAR@|ôà±%S@–ÖhÎH T@*±}ñtÒT@ÏµÚ+U@º“68aV@Øg!˜CW@V±çÝ×W@\Amñ€‹X@ÜÄ¿—:Y@ÖJýA~åY@ä|Q\…ŒZ@È²}oô/[@‘6´Ö
+Ð[@ÄLèm\@x>ó	]@µäáSž]@ßò­3^@&-fGÅ^@eÑQ`:U_@˜ jÝýâ_@?ˆCW7`@›0­Z3|`@ØÐx\À`@2€„&a@[õ9SEa@†–(¯†a@ØíŽNCÇa@â·ßb@vV)?5Fb@E¸L4¢„b@´ ÍeÂb@ï~†ÿb@['aY
+<c@ã[÷wc@uÎ_R³c@Ø¨f îc@<µãf(d@'æA*bd@ãÓMn›d@x7Ä¡7Ôd@hÝ¬ô‰e@à÷øhDe@‘js/Ø{e@wëÊóÚ²e@½ÏÙutée@ñøðÀ§f@ðŠ<½wUf@›mì1çŠf@t2Çø¿f@+q¯ôf@pÊ2d)g@.W:1]g@_¼z¬Åg@Í2ü%Äg@œäÖ06÷g@è=Fø)h@4É¹$n\h@œ9¢™Žh@*°‚|Àh@ÜÈzòh@æH,o#i@é+‰-‚Ti@È€ßS…i@Dúû*ãµi@¶hÇ4æi@xGÏGj@£ØoFj@¸g¸uj@ì,D£¥j@Ä\ôÞAÔj@Œ6-l2k@ÀBkì1k@û
+‹óp`k@çÈÆÁŽk@¸vÒÝ¼k@m¾5.Èêk@L±l@e8¿‘	Fl@]&rbsl@z+¡Œ l@Nn¡úˆÍl@B ðSXúl@p…›|û&m@ðZk>sSm@H½¦]Àm@œF™ã«m@÷v%«Ý×m@›f4H¯n@ü!£ Y/n@àÛZn@¯§-8†n@öO]¬n±n@°šûÜn@xño´lo@ãç§o52o@¼Ä÷¿Ú\o@./5]‡o@‹†F[½±o@‡ók»ûÛo@A£—mp@XŠž
+p@a1K°ø,p@L–áÖAp@I
+Üm¥Vp@îƒù‘dkp@ÔQ–‡€p@H’…‡µ”p@ãCXÉG©p@ ófƒË½p@É	Ûê@Òp@¨Ä·3¨æp@õÒâûp@û¤,4Mq@AkXN‹#q@ŸË#¼7q@-ON¥ßKq@šŠ >ö_q@_ó tq@Óë4-ý‡q@]irÙí›q@IðÚ6Ò¯q@$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560913
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560914
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560915
+BIN000000003208
+               €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €               €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €               €       €       €       €       €       €       €               €       €       €       €               €               €       €               €       €       €       €       €       €               €       €       €       €               €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €               €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €               €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €               €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €               €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €       €        ½×Â=¨@¨½’BRù±½ X4³³½£ÁEDÜ²½ij[ø5–°½!ê:hY«½2æ+÷’N¥½öéˆkhŸ½z	Ïi]Ì•½·Ta_'Œ½»cö‹~€½¯aŠg‡p½Ž8"È›QW½        ÓDŸ°€J=Ý>
+2uÔO=ÈÃ´ycK=¥8ÜØÑSB=Ÿ F×	1=Rm	…
+íæ<÷­%ÓV$½* ©£1°.½¾¸ñ›0½Œ-sü.½                                                ×»Gé…1=~%znë½Îí?PÛî/½D%•ìOÅ>½Öîw†HR½        7”iÏ¡C>=u¼Øu„T?=Ò“ÇÁ$“A=iÒ ¦¡D=etŽSF=-ßNìG=ÔÞ¼°HLF=ÄjdUšC=ÑG'(×==Ú«
+C°1=´>¨DNÌü<L”#‹›,½]6ÙºA|=½¤xrÃVìD½.¡ä>%ÑH½óßg£Ó½I½ÉRÅ/QG½È1ÛÜDŒA½'*èr¸1½eÿÁ`ö—=‘°ô4;=Ô_Ú»”ÖH=›(Ü¨ëQ=¹$`VFT=”øò{U=þÑßÈé™T=ÿDsœÎQ=Í±(V7K=ÔmÓFêA=œ×/7ú0=TÅê¶è!=                                ¬Élc(=ñBvÔX1=µf»ãü.=                        zþXöu/= ú‹(oH=È(â6V=sOÙ¶y[=)ñ œ/S=Õ²
+ÉhB½¯™;?Nj½©¸Z¢ìu½ˆñ[s”q½@¦ŠR:>e=ŠâÿŽ=Nl,Çá˜=Þâ ¿5o‘=—=ßÿ{kŠ½MN€ížAž½èÙ1›¨=Þœ‘ÁxÃ=ãK9d:£Û½²à¦dü½É Ý#}S#>éOt?mN>x|Eµ¿b?                                û‹{=O+@CŠfpMz;@y
+×ÓG3B@åJ,ÇÆE@ÁØnØH@#kIZ•K@ÊÇè7N@£+2±1P@{Q+Õ5FQ@­Úì¹
+KR@3œJU­BS@Åa¸w/T@=½Ãi‰U@ÍµfpoëU@ðRL|­½V@ˆ’’¾‰W@ˆ2MENX@ÉÍï&ÝY@àúiUÈY@=JF~Z@cŠ/[@ëdšq÷Ü[@’ÿ‚¥«†\@—&©œç,]@„dâaåÏ]@LX“Ùo^@B’›ñ_@—•ŽY§_@ë¢Å›`@Oä±fWj`@¼/Èï³`@î´Æ³sü`@²€ëÄðCa@U¶s‰sŠa@HÌÐa@ÂÅ·b@M=¬ ŽXb@êø¶ž“›b@ŽÊæNÑÝb@?Òñ.Oc@ýSí×`c@ç‹Ëi) c@½Bš•“ßc@ýs«¦Yd@1)ËŠ\d@¿‘ Ùšd@ûTÛ×d@¢EŽze@&Šñ­^Oe@hÌó´½Še@]Émä›Åe@É¥Fýÿe@ï
+³å9f@°œÑXsf@¨×Z¬f@ÌŠ‡êìäf@Ñ{bg@1sÞŒÓTg@òHxN-Œg@Ô™ðk$Ãg@‡Ž³‹»ùg@Ca´7õ/h@·†ßÓeh@¼ˆ×Y›h@ž“ü^‰Ðh@9Ù¤œdi@`ïT¢í9i@æ›m&ni@ØûÎè¢i@_;ì®Õi@Íc->	j@/¡‹•<j@ì˜Ïnj@÷o3àL¡j@Nõ…Ój@4äñS|k@#l17k@‘q¨ ¦hk@ ‹#IÝ™k@J%É±ÖÊk@Qï/”ûk@Ào¸¿,l@>þÉ_\l@6C_pŒl@ÉÌÓšI¼l@ð¬hìël@€«GZm@·¯²Å“Jm@è	šym@?Eùm¨m@ï<-×m@¹EÒ¬‚n@PoÑ1Å3n@Š “÷Øan@x‰Ñ¾n@­~dw½n@›£Móën@$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560916
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560917
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560918
+BIN000000003208
+        Î"ñÔj:Ý~z5>Ç%:® ŸûŠ¥+:êF)ëw¾.:ÇÔ`|}/:Q¯·žJ.:,Vòö²‰+:tÕW¯™':Ò,ªû÷Ó":n¯‰:6Óõî:Î%o7óô9£ËÄËì!ô¹¡~¬(â”º×@ÃèÑ/ºDØ¡Òqº±,>gKl ºŽÉFÙ±¡!ºè‚Ò:iÐ!ºQr/ù\ù ºðŠ{l+Mºûy°'Öº	²]Äºƒáž=Àº        âvÅ3øì:¨š´:`¤$”>Ò:	CFu“Y#:Ãù@†à':&ú#‰¨Ë):bÎÍ™ 9+:•S3¹4+:&[Öp):]®d
+Cò$:—-/Ëiö:-áz
+$ó:£éŒö¤ºqtÝ=‚$ºç·$+‹¾2ºâ%iÀ±p<º`6ðCºƒõÉDs6IºR-ºßNºþJš\óRºÔüM_nTºèJÁá ÃTº½¬ÉôØ;Sº´¦Š.TKº        Bö"H©W]:ÿåÉ§Ì¯w:œ«H/Ó_:iÜ’¶~«:®—²|åÝ:Â-Ç‹‹à:vkŠÖÒ¡:        ½Ž2Ðr¨„ºü¨Öe:ºo*_ò¦“º#SÓ€PÍ–º        µtÔ¦½2¥º        È^h ;A”ºÀê!†~ãº        9x	ôWLº>mIœ‹mºégç$uºø»†¸pwºQ˜‹&vºx–WHoº        XmIš…:(Až,¼®:‘ä´=;¤ñÓŽì¦:        ’5¨@»zxº±¬o²>C|º²ËP˜Szº-Á&†ñvºáï•ø:’pºÛ¤ñ¸i dºÔ¨Þ‡CLºg"÷…ÕL:!¤Œçêe:c)štdr:'ÕÔÀy:ÿº™Gln€:Aµ×gÏ¿ƒ:µÞÅ"¯†:½	°YÁ‰:Ô=§ƒyŠ:xr~Š:GÈá¯ˆ:ÿüš2z$:        üÆ«Ë—ºö¶N ™¾ºa.Ý4»õ®Û2·fÞº«õQM­Ôªº5!ùì\Isºm‹t/œ€:REã• …ˆ:Âc\ªÿˆ:{¾>?V…:Ûª‹m}:½-ôf:ÖqKo´hºä0hû›„ºžà÷F“º ¡_}MŸº?AŽ
+È¤ºq=8Î¨ºè½IrFµ:žÃºÉ;br–C†ÐÓ:«éc=½:²éÏ.«:fÙŽcÿ²•:        çdÙ&zºñ1xkûº‰½î!Ä¤º˜<€þ–Ï©ºóC+9?®ºnP1<±ºÊH))¼²ºÿ€‰Ñ"´º&Oþ#3Bµº×4LŠ¶ºZKéÛŸ¶ºMZ&T[Ø¶ºÝÃñÀ¾¶º˜ b[Q¶ºpkoWµºšDDî{´º,¶‹Ž£³º	´Ý.pd±ºáckØ=Ö®ºÂ,¥–ÛdªºYµõíLˆ¥ºõhµWX º6Ä&ëá•º"êhÚÈ…º        Oå"Szù„:€l'Î‰=”:ÃF7Þ!êœ:9šÜA(¢:ÖäÃ]AÏ¤:JyÑuq{¦:‰:?‚ñ¦:W²¦:6Þ€û½£:lÚŸ:CgÀÎÁ9•:8<-“Mñ~:1¥%OÇ¨€ºi&pšºQiZ3§º`ëAïè‹°ºð	Ü4khµºª£WÀ¹ºt`ã'½º’¶Þ—!¿ºìL	&¿º=ey ¼º‘·tˆø¶ºÖ¢±3«º        Ðõ>:9²:Ð·¯ Ä:‹·/)?<Ñ:qYC9,Ù:¬æºèòçà:=?„Oå:è§9\cé:¾ú0‰ì:K‡û3šçí:‡×mï—Tì:;I»³@æ:{5™Io3Ó:îÕî˜ØºÓÎ“üx÷ºZð°7Œ­»ò’×Ç§»|k{±ûW!»l´uq"E*»1T³$3»Tq;»ó•öK¨ÉB»v®pI“I»·üäêz'Q»2R‹ºV»        #(àsìÊ}=*b?†=$Ä–»§ˆ=ú#²ë.í‡=².BÑ¹c…=þ»¨3Pý=~˜í0œ½|=|¤(>7ãu=»¯×2…Éo=+Rr³ôe=õ¶wÆ¸\=‹M>µè³Q=9³v»I‹D=        [°¸-¥d*=0·ñÄ£"=ë:<ÈÇ¹!=8Ô™ûß#=.a†+QU&=%J„Ù©_'=‹Ïò5H'&=
+$*Ò¨”"=6°•6C=Àr¦<˜
+=                                                ËzŒ’£ã¼îuÅK<”=ì‰ˆ©®$=ùí~-/=Ø,ˆ:$i2=        ÂP?ˆƒX¬½Lc0óüvB=è«ú¼¦MF=ó‰>ŸïÁE=3ˆ¹ûÈäC=€ƒˆ™ØA=fMÿº$ :=ì»T2=>7œ–Ç!=W•ÜD]Ê¼©½¼ôp!½†A¼öÞ/½Ã°à¥Ž4½xê =7½3Ñ8ºX7½Þ[àƒÝ4½öúžm0½†šdÊso"½™ˆ,Ímò¼iS:•Dè=ÖÌHÜo/=o|ÁŠ¸6=Dh™)±;=P‰ªou>=oz˜?žW==h£½ŠG¢9=Ÿ±±4ç53=#F.",q%=¥(HôfÄð<;M)˜íê!½¼Q/Ñ‡3½                                %.]9¹¦1=€ôñÉ’"F=;‚†Ó‹l=                        	2«?_S½åÎw˜Û4-½†<Ü¥ÿ@5½ 6ÛûÅØ5½)øyä¨+½Î«g,
+þ<Ÿßˆo3=¶ÔfÒ?===¨›YŠÜc4=N@ÿûD%½
+ùc4†àI½ê §W†R½;ÖÌ*AC½÷DŠíÆD=ÿ«8=Q=4±jnW½•`-Å=3o½æÌÈùðƒ=~ØxÁ„H¡=¡s_›…>Ä½ø\ïñýHë½#[{iñ<e?                                À÷T»bB*@‚z8;@\çf|B@ÿ¹¡Xa±E@ïîJÆH@MŽDa…K@í«=N@®8í ½*P@‘‡Þ±?Q@4ãDR@%êbìÔ<S@Æe”o)T@¦*Ž1U@€qò¾LæU@´ÝOº¸V@g\žaH„W@wªÅ£IX@¾ÐÊ_	Y@ûVÖ÷ÃY@<ÈZ«ÚyZ@\é+f+[@Ó0^íØ[@KD¹‚\@%ÞU)]@¥emñÌ]@I¥aw&l^@®R¹»Q	_@)"ä^Ë£_@îF÷Ý`@k¡˜¡ h`@&y#‘@²`@<ŠT®Ëú`@BäÐ›OBa@ËÛÛíØˆa@²5§FsÎa@Mñn)b@3‚kWb@aMšb@BÆšSÜb@âð{‹Öc@Ñò¡^c@;‡àoºžc@„\/)Þc@íë%«ód@³ZÔ[d@!*bD³˜d@d6UE³Õd@/ª×$e@¦ž§·Ne@Ë\Ubo‰e@#júQÄe@× 4êµþe@2±±«¡8f@ÂŠrf@'#½z«f@á‹NX²ãf@égªÌÜg@þ°ßžSg@P
+wûŠg@e–XõÁg@éÕ
+*øg@&˜wË.h@\¤~°¬dh@<¬&+5šh@ÆY&gÏh@+åÜÈDi@Éz&Ð8i@‰ø²;mi@9‘ô÷ i@|@)˜Ôi@}Z¡íj@~†Ÿú:j@œ’A%¿mj@È¿+q> j@ÕÖv€yÒj@†é»Ïqk@IÍµÎ(6k@WÙàŸgk@´ÿâ]Ø˜k@«ž`’ÓÉk@³·-À’úk@9öì+l@»FyÜa[l@/Qt‹l@RûüN»l@ŽhŽóêl@ÚÞJÜbm@çpéIm@Oã±¥xm@qq"'{§m@"±“8Öm@Ä,£Ë’n@ìJÀÖ2n@/Ž„ïë`n@Tœ-ÓŽn@¶àG¼n@þôên@$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A517880178809560919
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A51788017880956095
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A51788017880956096
+BIN000000003208
+        vhmÁ¿RŸ—T†’¿OÓ€¿®ÇÅŸð+ÿ¾£ÔÍŠœâ¾	×¸4„&ì>Çe<FM%?Ï(DºÛ?_¡äœÍ
+?È£Lÿc?zýú^N ?¶ødµç>Pg—[eoè¾‚FÕ_å¿7@EÅ¿^à›,Ã¿sž=0l¿ž#£BÙW¿‰9ºº¿˜"Äp®û¾ý{oÿ¯t×¾°
+º(
+†æ>±›NÐ½ó>»5ð>Tð>        ”ÓîÑ‹pû¾â•Qž¿ÛÉ£ÍƒŽ¿Pžš'…¿gP–ÚØJ¿ŠÂU´´²¿›«ÆÓÏ¿$•ýøÁ&ù¾Zz]•¶ú>ãç±fPÈ?£Ô•A?¼ü<“ ?]ˆÅï‡¿F)Ìm© ¿š³a/YÈ)¿4|F‘D±*¿.Z®¹í¿§»OXu?ðexÖ^R8?›(ÃeêÓD?æ‡"Ú<I?I0öÔKrF?ºx—?Î9?½Tœ…ä?        È|”¼Å:?E«aâ”R?MzðX¢âW?´ä–Ycx??8™)/V\¿øJÎRõæi¿0ëá^ÊZ¿        iÖŽX7r¿"Çò¤Xh¿Y*Ø“	ÿ?Avört¿        Ü‰ãŽºƒ@ÏØîMw/@„ï¼šé5@ ÀCÂr¹:@‰NÀïÐ>@«è°‰9A@.B¬rßB@:h/fD@éØofÓE@©õ”>A,G@u‰ßùsH@Yaù3 ­I@=Þ®#²ÙJ@„ïEûK@ãÄ/°!M@7­øV"N@¢ƒˆÅ)O@Tü×âP@A\Î'’P@IAkÛ/Q@kÄ˜ƒQ@^%s9‡øQ@§q,kR@Çw±ÛR@ ´|;JS@&¸
+Óë¶S@¢öýqà!T@PÅãk4‹T@ð.M óT@ú–âlZYU@°d¢0W¾U@SX–F	"V@
+%÷Ö„V@vá©®ÐåV@%@dFW@ƒ$w*¥W@NÈÕlOX@šÊXè~`X@o­¾¿Ã¼X@`çF(Y@r—JµrY@.ÃHtÌY@éV,Wm%Z@=†«?¨}Z@Ö[÷U,ÕZ@£A’€ ,[@VA+‚[@nk)½²×[@TªøÂœ,\@N…Òî€\@˜³¨®Ô\@ðœß']@“÷9ù‡z]@Úáéª«Ì]@wÚïN^@ Ë÷Îuo^@ä…#$À^@§à3˜]_@é‚?­%`_@[8%»¯_@'“ônþ_@TŸ]4{&`@J	²‚ŒM`@ÓiÌlt`@™ Çi›`@Ú¥ŸÁ`@B»ôç`@6õrÜa@«¶…-4a@,ò”ÇðYa@n{.¹œa@s©»!¥a@®«~Êa@Â½¥—¶ïa@Ÿ—‹µÉb@õUå¸9b@#½ÿ„^b@ŸÕøÕ.ƒb@Ë·2·§b@â5×Ìb@D‚fðb@×éŽc@¯&…¼˜8c@(ÙS§„\c@M%µNS€c@w9¶R¤c@}³bN›Çc@tú×ëc@ó‡"ud@ï¿×º1d@gÀÝbæTd@ób©øwd@Ü®+òšd@;gÓ½d@F|*Õœàd@Ž;=ìNe@W%ê%e@ ÚŒÝnHe@d”Ýje@JG*¬6e@}U²Œz¯e@1g”™©Ñe@Ï¬4Äóe@òß »Êf@õ`Š½7f@~PuüœYf@â²dhi{f@/©›##f@wÎ=Ê¾f@rÁXÒ_àf@_çõeãg@€r+‰U#g@³,‡¶Dg@â¾Y©fg@ëuN7F‡g@’ëðvu¨g@„>¬”Ég@¬âœ¤êg@ÿf_¤h@Ã»Z£”,h@˜ÿ¬;vMh@†Ø	Inh@è_ÅCh@<¤Þ(Ã¯h@[Æ	ðjÐh@,·¹Ðñh@ë™)‘i@ÒÍe¶2i@v¤T$Ri@ÒÈ¾}åri@ XWô<“i@Ê±Ã¸‡³i@£úÅÓi@ˆ•è÷ói@¤›C°j@îud~74j@Ò½Ä~ETj@xÞLÜGtj@®Á>”j@¢%V*´j@ÀÄ
+Ôj@7M@2àój@G,šÇªk@eßªj3k@õtÿSk@U_ëÊrk@&ü‘k’k@ñïö²k@ÝèŠœŽÑk@ …•Dñk@V¢Q0Šl@-‡[€ù/l@öÄ´T_Ol@úÇÌ»nl@ˆwlŽl@lÊé"Y­l@F*û<šÌl@­ÍÒrÒël@#%ám@þ¤(*m@Ž1×FIm@ògÓ•\hm@ðZúi‡m@<Ìo¦m@rœ(lÅm@k	aäm@ƒVNn@*‹53"n@Ly¸–An@¸‡Læ_n@c§<n´~n@£µ·{n@+.xP:¼n@™Pž=òÚn@ß^íï¢ùn@ó™Í|Lo@Û3Nùî6o@`2'zŠUo@F»to@æ”Ú¬’o@2xÿà3±o@b0Ú;´Ïo@ŒÈý-îo@”BÎœPp@ziî ‡p@p9c4º$p@ÿ'@ê3p@îò-Cp@(ÕARp@8Ígap@ûˆ‘‹pp@UQX¬p@÷ðë*ÊŽp@Œöåp@gÆaý¬p@è7¼p@Eê†$Ëp@¡,¢4Úp@h•¶Ä@ép@x.ÂJøp@bRNRq@µäAžVq@@‹X%q@÷iÊÕW4q@nÄ2…TCq@> NRq@·k -Faq@ªÚä2;pq@ñ€ß·-q@+uÂŽq@ÄçóXq@/p“ö«q@¾ŽuBßºq@Ìƒ¦¡ÅÉq@ag¥©Øq@!‰¼R‹çq@ZÎQ°jöq@€—ÃGr@Dh2’"r@£¶!û"r@Z{£wÑ1r@«ûe™¥@r@ÂÍXŒwOr@O‹ÄUG^r@éàúmr@·Ð€à{r@£Åªì©Šr@×–qCq™r@uñŠ6¨r@"O€Åù¶r@Ô}úºÅr@t
+Ñ-zÔr@99/d7ãr@ç;¢òñr@ÔõŠì« s@Þ‰£Gcs@péü·s@ég BÌ,s@§J	ê};s@Þe´-Js@<fS¥ÛXs@KæÁ‡gs@YÇ¤2vs@vUE‰Ú„s@ðô=“s@ß	°-&¢s@Âk\É°s@÷®Îj¿s@Ap†
+Îs@/b‰¨Üs@K¦ÚDës@ê]ô}ßùs@©øvxt@˜hTÉt@÷åx¥%t@g²`ˆ94t@É¿üËBt@.’K×\Qt@øeVì_t@_W Ñynt@ˆ÷}t@HH’‹t@Ó59¥št@Og3¡¨t@÷‹|@'·t@Ù)Ï«Åt@°>´â.Ôt@oe4~°ât@Öó¶¤0ñt@@Y¯ÿt@xÍž,u@¯Qx¨u@cÍ¶è"+u@Eáò›9u@	¬™Hu@³céß‰Vu@=[dÈþdu@B#àUrsu@®3‹äu@MqÀjUu@ÜH…÷Äžu@ƒÉ43­u@¦¾ñ" »u@ÊÍÆÊu@|/"vØu@&oŸ7ßæu@üZŸ	Gõu@Ñ1ªš­v@54ív@\«w v@ÜàuàÙ.v@jõ…;=v@™„ö›Kv@ñïu4ûYv@È
+BYhv@ÄAµ!¶vv@KwŒÕ…v@Ù Ú_l“v@ÊÚÕÂÅ¡v@ï{® °v@))u¾v@ èœËÌv@Ù1÷ðÛv@¸¸¯sév@ûóSÆ÷v@úRºßw@
+Uhw@Êé¶·"w@™•1w@H­µBS?w@äº^rŸMw@@e•ê[w@ðn	®4jw@7ÉÝ½}xw@p£àÆÅ†w@¥zïÊ•w@C(ãËR£w@óðË—±w@+“ÅËÛ¿w@ÜTOÎÎw@ÌôÔ`Üw@Pvá¡êw@q<”õáøw@ÊÊ!x@^¹†;_x@E Âpœ#x@éýh´Ø1x@üC#@x@¼ã–mNNx@‘Zeæ‡\x@â=,tÀjx@QG…øxx@D`Õ.‡x@¹­A«d•x@y›Åœ™£x@µç«Í±x@ß­Î× Àx@$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A51788017880956097
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A51788017880956098
+BIN000000003208
+    eÍíA   @°îA   €ûeîA   ÀF²îA    ’þîA   @ÝJïA   €(—ïA  ÀsãïA   €ßðA    >ðA   À*dðA   `PŠðA    v°ðA    ›ÖðA   @ÁüðA   àæ"ñA   €IñA    2oñA   ÀW•ñA   `}»ñA    £áñA    ÈòA   @î-òA   àTòA   €9zòA    _ òA   À„ÆòA   `ªìòA    ÐóA    õ8óA   @_óA   à@…óA   €f«óA    ŒÑóA   À±÷óA   `×ôA    ýCôA    "jôA   @HôA   àm¶ôA   €“ÜôA    ¹õA   ÀÞ(õA   `OõA    *uõA    O›õA   @uÁõA   àšçõA   €ÀöA    æ3öA   ÀZöA   `1€öA    W¦öA    |ÌöA   @¢òöA   àÇ÷A   €í>÷A    e÷A   À8‹÷A   `^±÷A    „×÷A    ©ý÷A   @Ï#øA   àôIøA   €pøA    @–øA   Àe¼øA   `‹âøA    ±ùA    Ö.ùA   @üTùA   à!{ùA   €G¡ùA    mÇùA   À’íùA   `¸úA    Þ9úA    `úA   @)†úA   àN¬úA   €tÒúA    šøúA   À¿ûA   `åDûA    kûA    0‘ûA   @V·ûA   à{ÝûA   €¡üA    Ç)üA   ÀìOüA   `vüA    8œüA    ]ÂüA   @ƒèüA   à¨ýA   €Î4ýA    ôZýA   ÀýA   `?§ýA    eÍýAÿÿÿŸŠóýA   @°þAÿÿÿßÕ?þA   €ûeþAÿÿÿ!ŒþA   ÀF²þAÿÿÿ_lØþA    ’þþAÿÿÿŸ·$ÿA   @ÝJÿAÿÿÿßqÿA   €(—ÿA    N½ÿA  ÀsãÿA   °Ì B   €ß B   Pò* B    > B   ðQ B   À*d B   =w B   `PŠ B   0c B    v° B   ÐˆÃ B    ›Ö B   p®é B   @Áü B   ÔB   àæ"B   °ù5B   €IB   P\B    2oB   ðD‚B   ÀW•B   j¨B   `}»B   0ÎB    £áB   ÐµôB    ÈB   pÛB   @î-B   AB   àTB   °&gB   €9zB   PLB    _ B   ðq³B   À„ÆB   —ÙB   `ªìB   0½ÿB    ÐB   Ðâ%B    õ8B   pLB   @_B   .rB   à@…B   °S˜B   €f«B   Py¾B    ŒÑB   ðžäB   À±÷B   Ä
+B   `×B   0ê0B    ýCB   ÐWB    "jB   p5}B   @HB   [£B   àm¶B   °€ÉB   €“ÜB   P¦ïB    ¹B   ðËB   ÀÞ(B   ñ;B   `OB   0bB    *uB   Ð<ˆB    O›B   pb®B   @uÁB   ˆÔB   àšçB   °­úB   €ÀB   PÓ B    æ3B   ðøFB   ÀZB   mB   `1€B   0D“B    W¦B   Ði¹B    |ÌB   pßB   @¢òB   µB   àÇB   °Ú+B   €í>B   P RB    eB   ð%xB   À8‹B   KžB   `^±B   0qÄB    „×B   Ð–êB    ©ýB   p¼B   @Ï#B   â6B   àôIB   °]B   €pB   P-ƒB    @–B   ðR©B   Àe¼B   xÏB   `‹âB   0žõB    ±	B   ÐÃ	B    Ö.	B   péA	B   @üT	B   h	B   à!{	B   °4Ž	B   €G¡	B   PZ´	B    mÇ	B   ðÚ	B   À’í	B   ¥ 
+B   `¸
+B   0Ë&
+B    Þ9
+B   ÐðL
+B    `
+B   ps
+B   @)†
+B   <™
+B   àN¬
+B   °a¿
+B   €tÒ
+B   P‡å
+B    šø
+B   ð¬B   À¿B   Ò1B   `åDB   0øWB    kB   Ð~B    0‘B   pC¤B   @V·B   iÊB   à{ÝB   °ŽðB   €¡B   P´B    Ç)B   ðÙ<B   ÀìOB   ÿbB   `vB   0%‰B    8œB   ÐJ¯B    ]ÂB   ppÕB   @ƒèB   –ûB   à¨B   °»!B   €Î4B   PáGB    ôZB   ðnB   ÀB   ,”B   `?§B   0RºB    eÍB   ÐwàBÿÿÿŸŠóB  pB   @°B   Ã,BÿÿÿßÕ?B  °èRB   €ûeB   PyBÿÿÿ!ŒB  ð3ŸB   ÀF²B   YÅBÿÿÿ_lØB  0ëB    ’þB   Ð¤BÿÿÿŸ·$B  pÊ7B   @ÝJB   ð]BÿÿÿßqB  °„B   €(—B   P;ªB    N½Bÿÿÿï`ÐB  ÀsãB   †öB   °ÌB   VB   €ßB   èh!B   Pò*B   ¸{4B    >B   ˆŽGB   ðQB   X¡ZB   À*dB   (´mB   =wB   øÆ€B   `PŠB   ÈÙ“B   0cB   ˜ì¦B    v°B   hÿ¹B   ÐˆÃB   8ÍB    ›ÖB   %àB   p®éB   Ø7óB   @ÁüB   ¨JB   ÔB   x]B   àæ"B   Hp,B   °ù5B   ƒ?B   €IB   è•RB   P\B   ¸¨eB    2oB   ˆ»xB   ðD‚B   XÎ‹B   ÀW•B   (ážB   j¨B   øó±B   `}»B   ÈÅB   0ÎB   ˜ØB    £áB   h,ëB   ÐµôB   8?þB    ÈB   RB   pÛB   Ød$B   @î-B   ¨w7B   AB   xŠJB   àTB   H]B   °&gB   °pB   €9zB   èÂƒB   PLB   ¸Õ–B    _ B$end ''
+$begin ''
+DesignInst_1.setup/TraceDataFolder/21A51788017880956099
+BIN000000003208
+        »±¤_êƒ½€˜gw¾)”½1Íø¨:«˜½}À”n¯Ý•½­gî™x½¦þ_Šû¤…½šz†žÚ{½iµ¥CXq½#LÌÒ<½d½Fçz•x.W½zWµqÃ©F½–Q üƒ‘.½–YÚ¥r"=9¥2ÑX·*=*þKR2=ÉÅMÇ±3=HÌ†§º2=YÂqöWO0=-"suç *=Ø Mö—ß"=ç]-ƒ¸õ=ð1º®Ð…=ÔÇ|,˜ñ¼ÀßŠ-…½        üí[´ ½Óâ>L¼#½ÉP‰´Là%½Ö|f³\.'½¡UÃÀ¸'½‹|í¯—”'½ã–ÊÝ¹Ø&½ø¤Æ¡Òœ%½ô”õ§ø#½¨4QÓ„"½w¨ø^§½{z‹@ý½h^²àf.½ÁÀk%_½´²¯¢]	½žÿ€†Ûq ½û)‘TSð¼ìm/GÞlµ¼¸Vfœk«ç<éÝ?'÷<…¶çò =i@ûfr‡=£ò|°Rì=g­‰H…C=        @$jÀ¥û=¸3Ð5F=¼º¬ïA=šQÐsÜT =ÀJ¹°ù<Ðª¾aËñ<£¦òj\â<        ?ïdã¼tf!%ô¼")@ÕK ½›#=ûÌF½        ±tV×¼        öyç®ªº¼ØCIœ¦î¼        oT1ooðZ½<Æá$šï#½ÓƒÈ0ÍQ½Eœ75W½s³ä£¢½Ã!-¬äî<        6tÜ$rQ=òÁy0úLv=yA¼£¶¢;=hOH\g=        Ëþr¶ ½"OþÔqÛ½«zFÑAƒ½ÚVÈ^¤Ç½|•e6½Þ*pËNf½£M;ï‡½9¶ÎH¾ ½¶ »p°½1h˜êô¯½'T>t•½Ô}÷S½Ÿ¥,%Ü½7Óí·¤!½©È“½½EÍž;«½†÷¦=PØ½6š»Ñ•½<¸Saá½        FàS>2½ã1¡ýò 
+½#4r|_½V©ÌtØ¼û¼±¼ J°í¼¹ïe½	PÆ¼ß¨#RwuÞ<|ŽÌ®Æÿî<sŠ—2Æÿó<Ž©DETô<,þó>VÎï<ŽÏ¶ÔøÙ<Eñú,Þ¼jxïÁÐòø¼“ÃŒ½èl"Ú»½Cx®èA½F ÄY‡E½åÑ ç0Vô<®øL›"=JI„†õ7=©•(;C!H=jTŒîT=³˜%DêÍ\=        ï÷àç’½•y’•þ§½´ƒãP@%¢½àÇgkœ½ÄE¼8‹˜½4TTuÉš–½=>­,¡•½q%û[ú)•½· wO˜ø”½Y®˜–™è”½uf¬¬á”½|[.+ÆÑ”½Ãg’bª”½LºtÞ+_”½ÕTNUå“½ó†pÛ\3“½!Ë‹A’½ÞdAœ‘½¡ZHK½a$f¾Z‹½çàì‘z‡½6·.Zˆ0‚½oœŠ„‚y½×Úåà¢dk½        lwcêƒg=ëjÒ“°x=	Ð¢ã’‚=bûÐ:‡Gˆ=N«\x"=}Ö­sDc=ítA¦g‘=Ÿ§å2j‘=árº¬7=™+ü;‹=›dï9"ì‚=oäðyIm=[Åÿ×%o½„Å<êæ!Š½7ƒIÑ ¯—½	ƒ1¡°¡½Âk»íÉ§½_ELç¹­½ý=¯‡*y±½I·ü+^³½vë™ñ´½j8lû(³½ÞŽN}ÏÜ¯½ézö…£½        ÷hHìE$¬=¯=OÍ“qÀ=¹48¨^Ì=´“û]Õ=ú<‚C©Ý=ù/Õ+ã=ß†Øõusç=à˜2É.ë=IînPÛóì=# î™,ùë=ûÉËé—Uæ=Nî*0ƒÓ=áÎ7Ê²AÙ½J:í¡À"ø½Yþú^F	¾šaå·æ¾${*_è#!¾ÌŸé™­)¾"$‹ö“<1¾z,wl©}6¾'?b;¾ ç/’¨K?¾+µÞQ]#?¾§Òìd7¾         ZŽRp<c¿aµw(ðkz¿½!©³†¿'¾U;Œ¿Ã–%‹ ¸Ž¿çöÊ³Œ¿)‹H	nI…¿[A„žßgx¿Ñ»¤dÿY¿îaÓ•Z?Ó[¨­’Ñh?p;N½f?ž©<è‰ØU?        uç²až@¿ˆr‡ÂÊ.¿Ò}Èk??U¤»Ï5>?¢dè¯&§&¿rÅ™½Œ‰=¿åraRHÑ1?{J›øÜL?R¤vÃ]u/?­RRš®?                        ©—¸qkæ@ö˜m­Õ6@B—Œ;À`?@ÒKœ¯¢C@Y\†-ƒáE@ñyz¾gH@`<–çÐ²J@7u$”ÝÐL@O§£i/ËN@-RÀw"TP@š–ûn6Q@jÍ]®IR@¤Ñ¡)ÝR@÷¢%û£S@Q¤N¢×cT@È	
+nU@à?x^ÑU@…5Àp0€V@ãV›ÙW*W@Nº8ÐW@<“*rX@?Õ5GxY@u<Ä‰f«Y@N÷œ0CZ@dãÖÊØZ@ƒÚ0Û'j[@öï×Ö¯ù[@žò|©Ê†\@0¤Û¨›]@êƒiCš]@¤ÌŽ/Þ ^@‹—”ˆ¥^@ØÊ¥Y(_@#‘ç¡i©_@@Iœf`@ËW‰ÿKS`@ùån‘`@7ÞLÕÎ`@*"‰a@VD
+;’Ga@–èf2ö‚a@‘ÌJì»½a@´ìvyé÷a@Å„1b@" ²‡’jb@ó($w£b@¸ƒ#Ûb@µF=Ÿc@‹<¼†¨Ic@çõî;€c@·a\¶c@H÷ìc@^óW¢S!d@¨_‹1Vd@ëiAnªŠd@d7–JÁ¾d@ihPûxòd@Êª:Ô%e@ð&Õ£ÕXe@ÁÁÛ´‹e@¤[ÐÔ½e@ò® ?×ïe@Ä¡1‰!f@?Ñ]ÁìRf@Np*ò„f@?6]³Ð´f@è®êàTåf@+¿mD’g@½–ŠEg@Ußµ}?ug@Ÿ•I“²¤g@`åÓg@”!_Ùh@X$þ1h@¨Fõ
+`h@bmD“JŽh@—à$'Q¼h@
+ä——êh@MC·i@4zâÑEi@úâËäEri@ÎiKg?Ÿi@—2gÌi@Cšbé›øi@íókë %j@RX¡b6Qj@Û==}j@‹o˜a©j@ÁÄa°ÂÔj@„VöC k@ýñš,˜+k@ûä‰úÂVk@¯	/4Äk@íà`›œ¬k@(ç–ìL×k@}LßÕl@©7F%8,l@l¸˜ltVl@Ôˆý]‹€l@Ð¾é}ªl@Ç‡ÌKÔl@(0Ý…öýl@2òa~'m@š"òôãPm@#IPÏ'zm@PYæ}J£m@ãlŠLÌm@_˜Þy.õm@øj	Ððn@ß<5”Fn@F[øªon@ !ø%—n@qôÇ¿n@FÏ‰óçn@<Š­Vo@|yËô7o@`MÇSË_o@{qY†‡o@vÞóC&¯o@«	„x«Öo@¼PZþo@DNÌ¤³p@ˆÙRO&p@Ì«‘eÞ9p@V
+aMp@/Å‘m×`p@·%ÂºAtp@ý­} ‡p@Ö/z¼òšp@‚!“Ã9®p@ú¤ÏYuÁp@þ°g¦¥Ôp@ÍýÌÏÊçp@aÔ©ûäúp@˜êìNôq@¬#Ëíø q@ Åûò3q@Áî«›âFq@A³¥ïÇYq@Aþ1£lq@Y.9tq@+BÙo;’q@"yØÜø¤q@Å”:Ÿ¬·q@¤é{ÕVÊq@ ò‰÷Üq@šÓÆïq@eÉXr@¬q±ƒ¢r@E‰³'r@hé’9r@÷B­ŒüKr@x×6k^^r@!är¸·pr@U`Ûƒr@K(zQ•r@c”ë4‘§r@%ý`7É¹r@¤,£#ùËr@î½!Þr@µj´Aðr@ÜHKYs@÷’Äis@Dºï˜r&s@ë‹ºÝs8s@|¨mJs@Èµñ`\s@C=± Kns@dëˆ÷.€s@5&R¥’s@l:–=á£s@‘Ó¯µs@ñÃ-zwÇs@$end ''
+$end 'DesignInst_1.setup/TraceDataFolder'
+$end 'AllReferencedFilesForProject'
+$begin 'ProjectPreview'
+	IsEncrypted=false
+	Thumbnail64='/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\
+BAQICAQECAQEBAgICAgICAgICAQICAgICAgICAgL/2wBDAQEBAQEBAQEBAQECAQEBAgICAgICAgICAg\
+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgL/wAARCABgAGADASIAAhEBAxEB/\
+8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQR\
+BRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUp\
+TVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5us\
+LDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAA\
+AECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHB\
+CSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ\
+3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4u\
+Pk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD+/iiiigAooooA4/x78QvAPwq8J6t49+KHjjwf8\
+N/Aug/Yf7c8aePfE2i+D/Cejf2pqVno2mf2t4j8Q3tvZ6d9o1jUdPtIPOmTzrm+hgj3Syojfgz/AMRQ\
+H/BJb/hdX/Cpf+Fn/E3/AIRn/ov/APwqrWv+FK/8in/wkv8Az9/8Jd/yEP8AiS/8il/yFv8AqGf8TOv\
+I/wDg7ElMH/BNT4dSiK1mK/tf/DH93eWdpf2zbvhZ8cl/eWl9DJFLjORuQ7WAZcMoI/zi7zw9pWqky6\
+XLb6HfEADSrlro6POyAqn2HVrq5nlsriVjCpjvD9mVllne/hjZLeMA/wBs7w94h0DxdoGh+K/CmuaP4\
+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\
+TTybpZXdgDsKKKKACiiigD//2Q=='
+	$begin 'DesignInfo'
+		DesignName='HFSSDesign1'
+		Notes=''
+		Factory='HFSS'
+		IsSolved=true
+		'Nominal Setups'[1: 'Setup1']
+		'Nominal Setup Types'[1: '']
+		'Optimetrics Setups'[0:]
+		'Optimetrics Experiment Types'[0:]
+		Image64='/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\
+BAQICAQECAQEBAgICAgICAgICAQICAgICAgICAgL/2wBDAQEBAQEBAQEBAQECAQEBAgICAgICAgICAg\
+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgL/wAARCADIAMgDASIAAhEBAxEB/\
+8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQR\
+BRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUp\
+TVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5us\
+LDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAA\
+AECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHB\
+CSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ\
+3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4u\
+Pk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD+/iiiigAooooAKKKKACiiigAooooAKK/Dr/gpV\
+/wXz/Yo/wCCeOk614ZsfE2j/tI/tHaXrGnaQ3wA+GPiu2S40Rh4j17QPFUvxF+IlppGp6X4AvtHn8Ke\
+IILvR5VuvEKag+nW9xo9rY37apa/yceAf+DtL/godpH7QE3xG+IfhH4LeMvglq39g2Gpfs76N4Tbwtp\
+Hh3TbW58Kr4j1bwH8RBc3XiO18YXen6N4h+zS67qOv6TaXXjCeVtHngtbC1tgD/SMor8p/wDgnT/wWM\
+/Yu/4KP+EfCSfDP4jaF4I+POqaFYXXi39mrxvrEOm/Ejw74iez8UXmr6N4Uk1C2tIPizpltY+DPEWoi\
+/0Bbl4NGS0v9asdDmuvsMX6sUAFFFFABRRRQAUV+U3/AAVW+KvxBtPB37PX7J/wR8feKPhr8bf20/j5\
+4O+F2ieOvAusahoXjb4f/C/wxqOn+L/jJ8RfDuqaTdwXNrNpvh62022nMMiO1t4imCup5riP2Cf2x/H\
+EP/BO/wCNHiT4yvqPxD/aE/YAtvj58Lvjjp2u+IryLxB428V/s7aXrmtaVdat4m1S1vrs3Ws+FrDRob\
+jWLmC9ln1GG/unW5lSSMgH7IUV+G3wJ/4LJeLfif46/ZGsfiP+xF8RPgr8Hv2zrg+GvhD8Z9U+KXhTx\
+Zaal8QLawj+36MPBemeH7a+t/Cra/ILXT9Xv5NPn1K0kTU4NJW385INDSf+Cxms+K/2ifGnwr+H/wCx\
+r8SPiL8LPhz8etV/Z+8b/EfwR8SfBfib4u6J4h0HWW0HXPGH/DJuiWNz4xuvhxa3kdxPJrCgW62VtI7\
+7L2OSwQA/bmivyx8Uf8FO9D+HPiH/AIKLeFfij8K/+EL139gzwZoHxF0W1/4T5dSj+Pfgvxr4dvdW8D\
+anok8vgy1Hg+7vdbPhzSLmHGrx2N94nhjNxcNFIleDfFb/AILDeOvh/q/wL+Hfh/8AY0u/GPxw+Kn7N\
+HhP9p/xb8M9U/aN+Hvwyt/BPhPxjPdxaf4Q8JeIviF4bspvjB8R4VsrgXGjaTpcN40oMFnFdvFdG3AP\
+3HorzH4L/Ep/jF8KfAfxPl8DePfhnceNfDljrd38P/ih4a1Hwf4/8H306sl94f8AFHh7VYI5rHUba8i\
+nj3bfKuI1S5t2kt5opGKAPTqKKKACiiigAooooAKKKKACv54f+DnP44/FL4I/8E0W/wCFX+L9V8IL8W\
+vjn4O+DfxFbRrmXTrzxN8MfFPgL4paz4k8HyaxYPFfaVpl/eeGdHS+NhdWk15ZRXGmXUs2mX+oWd1/Q\
+9X8xH/B2V/yjQ+Hn/Z3/wAL/wD1V3xxoA/zjNT8Mtqs89/od3Ne3NxI81xpWrXyT+IJbhy7zzwXr20E\
+WvSTTNGUjj238k1y0SWkqxm5l4aeCa2mmtrmGW3uLeWSCeCeN4poJonMcsM0UgDRyq6srKwBBUggEV6\
+HVuZ7LU4VtdYtIpgsSwQatbwqms2CIiRxMsscka6vFGkVughvDIFt4Ps9rLZbvNQA81s728065jvNPu\
+7qxvId/k3VncS2tzF5kbRSeXPA6sm6J3U4IyrkHgkV/WZ/wTw/4Os/2l/gZ/wjHw1/be8Nf8NO/C2y/\
+sXRP+Fn6ZJaaB8ffC+i23/CE6B/aOoaj5a6d8WfsXh3SPFmoSx6tFa6/r2ta+r3/iyCBNtfyo6r4Yub\
+CCXULO6t9V0uMoZLm3Pk3lmssgjiGp6XMfNtSDJbI80fn2QmukgjvJZCAeYoA/2j/wBl/wDbK/Zc/bR\
+8FS/ED9l343eBvjH4ctNn9rr4Z1CaDxH4a8/VvEGiWH/CYeCdbtrXWvBv2y/8K+IP7P8A7V0+z/tGDS\
+5Lux+0WhSdvpmv8Wr9mD9qL9oT9jr4hWfxs/Z5+NWvfArxNZS2Fje+ItK1u5sdP8UadpWvaF4nPhHxJ\
+4Xt4rj/AIWN4Uk1nSvD76lo82n6jYSRND/adsLSVmP+oJ/wQp/4KG/EH/gpZ+wbovxy+KukafafEPwX\
+8Q/EXwU8V+JdNs7XRYPiRqfgrw74N1k/EOfwlp7SWvgzU7+DxbDHe6fZXNxYm802e+sV060vYdG00A/\
+ZGiiigD8fv2j/APgmDp/7bX7cL/F39ryw8GfEH9k/wB8Cbf4e/Bf4S6J49+KPhvxivxJ1XxHp/iHxV4\
+/8Yt4Ug0ZNNiMJ1LT4YbLXL1buCw02a5ghkhaMeW+Cf+CTnij9nLxz+3F4O/ZRuvhv4J/ZL/a5/ZE1z\
+4Y6V8MvFHjv4o6v4l8DftB/8Il4i8JeH/E32rXtC12S7+H81t4k1ubULh9Yn1GOXXWS2057awtYJOq/\
+au+OXhaz/wCCiP7OvwR8C/tP+KvAnxiuvFPwe8UfELwv4u+P+kfDn4D+Fvg/Z+JNQTUfhro3wluL2xh\
++Nvxz+Jsur2ekWWn3EGvatpcAsdXsJdEgiiW/+Yvgr+0X4vg139ofU/j3+0j8cvBXhnR/2eP2vPEv7Y\
+GoaV4v1S81n9m74meGP2u7rwZ8BtI+F+geI9N1Ox+EHi3UPgZJrcWhaXpOnW51u0stN1uO3ub6S21CU\
+A+n0/4Jx/G5fhf/AMEkvBP/AAlHwq/tX9gr4geC/FfxguBrfi3+z/Emn+HdFtNOv4fhtL/wg3maxevc\
+QO0S6pFo6MpBeRGyo+ZP2nv+CQH7WP7Rvxn8Salq/wASP2Pj4R134uWHxB0P9qO3+D2q/Dn9uj4feG7\
+DWbDU9N8H6Zqvwh0jRvDXja60+ysls7fV9baXU5wBcNcWreTDb8ta/GDxT49/Yw8C+O7H9trQvhj8O/\
+FX7YvxC8X6Bc+M/wBpb48fFXxF4G+E1j8BvEeq/Dj9lf4z/tD/ALOvxSsNa074h6j4jm0rxLc6VrXxC\
+0q7tJPEGn6DbXes3tpaaHf/AG/+1P8AET4r6t/wTS/Zo8V+HNP+I3wh+I/xH8W/sI6Fqvg25+Nnxd8C\
+eOtOX4i/Ez4WaF4k+HXi346aZdXfjbTfttlq93pmr65Ob7xEYrye8vYbvUvNicA/O3/gop8MfA/7bX/\
+BVb4Gfs9fA7XvFmp+JJPC+mfC3/goho1t4N8VaP4V034C/Drx94A/aE8JW/iTxRqWiQWGr3+pT28sNl\
+cWclzEbxdGsmuQXNtX6G/8FGP2DP2kP2ovG2iaz8L5v2MviT8OU8BzeDZfhJ+1/wDCC5vY/hzrM140l\
+x8QPhH8W/hR4fi8X6Zqc9j9ljfSrnVF0pJbHz/Lm82OOz/PfxZ+0iPhP8Jv2ifCfx5+PXx8+Efxi0v9\
+qcfDf4Pfskr+2h46tdU8EeI9Y+EFrpXgvWfiB+2h8V7/AE/xPrf7N2o3s1x8QodWuNV0nRrdYotKubf\
+UZFm0ab9bfiJ+0d4t+HP7HPgXR/h58RLf9pD9pS++F3wB8Ma18Qvgj4S174/to1z8VvDzaW/7WeufDf\
+4M6JrOsaj8KpI/DnjjxFpU1tpb2evXGjw6XaOBcvJCAe7fsJ/s3a9+yH+yb8GP2dPE/wAQLv4oa78Mv\
+D+o6bqPjK6S6iivJtW8R614jGlaTDfXEs0Ph3TItZj0zTElfcun6PbL5cIAhjK86/4Jc/EXX/ip+wR+\
+zV4y8WeJPHXjHxZe+AYrXxN4s+I9t4vTxX4j1vTtT1CzvdXvdR8bWkV54hhlaJTFqKNPa3aAPbXM0QD\
+UUAffdFFFABRRRQAUUUUAFFFFABX8xH/B2V/yjQ+Hn/Z3/wAL/wD1V3xxr+nev5iP+Dsr/lGh8PP+zv\
+8A4X/+qu+ONAH+ctRRRQBPbXV1ZTpc2dzPaXMW7y7i2mkgnj3o0b7JYmDJmN2U4PIYg8E1keMNSttL8\
+Nz+J7fQtBOsQ61pejJI1lLFYf8AE00/XLyPUW0W0uY7J722fQbZYYzb/Y5luZ/t1peO4dNCua+IX/JP\
+Lz/sc/C3/pj8b0AeE6xrera/di91i/uL+dIhbwec4ENnaLJLLFYafaxgRadpsbzS+VbQJHBCHKxRovF\
+f6bH/AAZ+/wDKKfxf/wBnf/F3/wBV/wDBqv8AMSr/AE7f+DP3/lFP4v8A+zv/AIu/+q/+DVAH9UdFFF\
+AH5jf8FGfEHgD4V6d8OPib4tsPi9cT+KvFGn/CmbxFpf7bn7VX7IXwB+HGmrpPjHxdbeL/AIx698BPE\
+s1j4etp9QtW0uHWJ/DF9dXV3q2m6fd30Nnb2vk/IHjyW50H4Zfsx/FLwZ8Kfi54p0T9pLx94A+Ednb6\
+n/wXE/bw2eHfiL8RfEviDQdCutN8T/CLxF440Dxx8LXs9Ftr9NdstXi1Ew6qkE3h23u4Z4E/ZH4zfB2\
+f4vWHhyHT/i18X/g7rPhfV7rVdP8AEXwk8RaDYy38d/pF9ouoaL4s8I+O/Cuv+GPHmgS2l87ra65oOo\
+pa3NvDd2RtrqMS14l4d/YN+CvhX4PfAr4J6HqPjqy8KfAH456H+0P4ZvU1bQTrniP4kaR408SfEG8uf\
+F0p8MfZJNG1HxV4s1qe8s9Ls9KjiSdLfTTp9vFHEoB+dmu698NPCXw0/aR8ZeJ/Bf7VUXiX9mv9o74B\
+/s4eIfDOg/8ABV3/AIKDavofiPXPjNcfs6WOreI9F8V6h8RtPuIdJ0e/+PVwLaKfR1m1aHwgksv9lPq\
+TQ6fxPhf4h+Drm28K+OfHXwt/ac8MfBP4hftDfGL9mTwR448Of8Fev+ChPjHxlH8S/hh4g+KHhrQm8d\
+/DzUPFujQeGfDviHVvhXq8NtdabruvvYSapaC8gCO8ifpv45/YE+Fnjz4k+L/HN/49+L+k+FfiV8Tfh\
+b8Zfin8EdD13wdD8I/iV8Tfg4fCLeBvFXiO21LwHdeIdPlik8AeCXvLTRvEOlafqUnhe1fULS4cSGTl\
+vCn/AATd+GHh2/0mHVfi/wDHnxz4B8LfFf4pfHDwN8I/Fmp/CaHwB4K+Kvxav/Hepa94v02Xwf8ACDS\
+de8QXllefEnxc+kQa/rmsWlg+oJIlu8sELoAflt8M/wBoL4QfED9mr4nftKJcXurWvw7/AGZtZ/aHn+\
+DHwq/4L1ft+/FH496TNp9jpGoW3gv4o/D8SaSvwyVUv7m01LUTe6odO1OK3sl0+8Fy09v654h8TeCr1\
+vGNr8Kfh9+0v4m1b4d/sraX+09460r4j/8ABXH/AIKI/DS40A2HjX4yeAPih8J2PhvxZ4s87x74c8U/\
+B7UrIswisb+6uZ0NxZRWkc9793+H/wDgnlo+kfs7a/8Asoax+1D+0z41+AWsfA6++AOmeA/Etv8Asx2\
+h8JeDrnSLPQLDUvD/AIp8Hfs0aTrNz4msNGtGgtZtV1HU7VxdyyX1leTCKWL0i5/Yf+D03xM/aF+Klv\
+qXjrTde/aX+Cln8DPiFptjrOjjw7ZeHrWz1yxl8SeE9NuvDsr6L4vuY9euZLqVprjT57mEXbab9qnvZ\
+roAx/2DNBv5/gronxb1bw14t8G3Xxr8OeB/HOj+GvEX7aH7TH7ZlvZ+CtX8LWfiXwtcf29+0bbWbeA/\
+FL/8JTqkOrafodibSf8As2ykn1XU/Kto7Er6l+GPgDRvhR8Nfh78LfDtzqd74f8Ahr4H8J+ANCvNamt\
+bnWbvRvB2gaf4d0y51a4sbK2gn1OSy06B53ht4Imld2jhiQhFKAO4ooooAKKKKACiiigAooooAK/mI/\
+4Oyv8AlGh8PP8As7/4X/8AqrvjjX9O9fzEf8HZX/KND4ef9nf/AAv/APVXfHGgD/OWooooAK5r4hf8k\
+8vP+xz8Lf8Apj8b10tc18Qv+SeXn/Y5+Fv/AEx+N6APnSv9O3/gz9/5RT+L/wDs7/4u/wDqv/g1X+Yl\
+X+nb/wAGfv8Ayin8X/8AZ3/xd/8AVf8AwaoA/qjooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK\
+KACiiigAr+Yj/AIOyv+UaHw8/7O/+F/8A6q7441/TvX8xH/B2V/yjQ+Hn/Z3/AML/AP1V3xxoA/zlqK\
+KKACua+IX/ACTy8/7HPwt/6Y/G9dLXNfEL/knl5/2Ofhb/ANMfjegD50r/AE7f+DP3/lFP4v8A+zv/A\
+Iu/+q/+DVf5iVf6dv8AwZ+/8op/F/8A2d/8Xf8A1X/waoA/qjooooAKKKKACiiigAooooAKKKKACiii\
+gAooooAKKKKACiiigAr+Yj/g7K/5RofDz/s7/wCF/wD6q7441/TvX8xH/B2V/wAo0Ph5/wBnf/C//wB\
+Vd8caAP8AOWooooAK5r4hf8k8vP8Asc/C3/pj8b10tc18Qv8Aknl5/wBjn4W/9MfjegD50r/Tt/4M/f\
+8AlFP4v/7O/wDi7/6r/wCDVf5iVf6dv/Bn7/yin8X/APZ3/wAXf/Vf/BqgD+qOiiigAooooAKKKKACi\
+iigAooooAKKKKACiiigAooooAKKKKACv5iP+Dsr/lGh8PP+zv8A4X/+qu+ONf071/MR/wAHZX/KND4e\
+f9nf/C//ANVd8caAP85aiiigArmviF/yTy8/7HPwt/6Y/G9dLXNfEL/knl5/2Ofhb/0x+N6APnSv9O3\
+/AIM/f+UU/i//ALO/+Lv/AKr/AODVf5iVf6dv/Bn7/wAop/F//Z3/AMXf/Vf/AAaoA/qjooooAKKKKA\
+CiiigAooooAKKKKACiiigAooooAKKKKACiiigAr+Yj/g7K/wCUaHw8/wCzv/hf/wCqu+ONf071/MR/w\
+dlf8o0Ph5/2d/8AC/8A9Vd8caAP85aiiigArmviF/yTy8/7HPwt/wCmPxvXS1zXxC/5J5ef9jn4W/8A\
+TH43oA+dK/07f+DP3/lFP4v/AOzv/i7/AOq/+DVf5iVf6dv/AAZ+/wDKKfxf/wBnf/F3/wBV/wDBqgD\
++qOiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACv5iP8Ag7K/5RofDz/s7/4X/wDqrv\
+jjX9O9fzEf8HZX/KND4ef9nf8Awv8A/VXfHGgD/OWooooAK5r4hf8AJPLz/sc/C3/pj8b10tc18Qv+S\
+eXn/Y5+Fv8A0x+N6APnSv8ATt/4M/f+UU/i/wD7O/8Ai7/6r/4NV/mJV/p2/wDBn7/yin8X/wDZ3/xd\
+/wDVf/BqgD+qOiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACv5iP+Dsr/lGh8PP+zv\
+/AIX/APqrvjjX9O9fzEf8HZX/ACjQ+Hn/AGd/8L//AFV3xxoA/wA5aiiigArmviF/yTy8/wCxz8Lf+m\
+PxvXS1zXxC/wCSeXn/AGOfhb/0x+N6APnSv9O3/gz9/wCUU/i//s7/AOLv/qv/AINV/mJV/p2/8Gfv/\
+KKfxf8A9nf/ABd/9V/8GqAP6o6KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK/mI/4\
+Oyv+UaHw8/7O/wDhf/6q7441/TvX48f8FyP2Avih/wAFF/2F9U+DnwW1vQ9P+KPgP4ieHvjV4O8PeId\
+lppvxG1Lwf4a8aaBL8PV8RXF9DB4S1S/sfGN3JYahdrJYfb9NtrO/ewsryfV9OAP8qaivfP2j/wBlz9\
+oH9kX4kX3wm/aP+FHjD4S+OrP+0J7bS/FelTWdr4g0nT9e1fw03ifwhrChrPxh4Pn1jQdWjstX0ye60\
+6+WzaW0uZoirnwOgArmviF/yTy8/wCxz8Lf+mPxvXS1zXxC/wCSeXn/AGOfhb/0x+N6APnSv9O3/gz9\
+/wCUU/i//s7/AOLv/qv/AINV/mJV/p2/8Gfv/KKfxf8A9nf/ABd/9V/8GqAP6o6KKKACiiigAooooAK\
+KKKACiiigAooooAKKKKACiiigAooooAKKKKAPmn9p39jj9l/9s3wZD4C/ae+Cfgj4weHrPzP7Hk8R2E\
+9r4m8M/aNV0DWdQ/4Q7xxodzaa34M+233hbw+NQ/srULP+0bfTEs777RaF4G/hm/4KC/8ABrT+0v8AA\
+z/hJviP+xb4i/4ad+Ftl/bOtf8ACtr6K00D4++F9Ftv+E0177BZ6V5i6d8WfsXh3SPCthHLo8trr+va\
+1r5j0/whBAm6v9C+igD/ABJrm1urKd7a8tp7S5i2+Zb3MMkE8e9FkTfFKoZMxurDI5DAjgiuT+IX/JP\
+Lz/sc/C3/AKY/G9f62v8AwUO/4I+fsaf8FFfCniyb4jfDzQ/A3x51TQ7628KftJeCNHi074i6B4haz8\
+M2Wkax4uh0+6tIPi3pdtY+DfD+nfYPEDXMlvoy3djod9oc90L+H+Nf4vf8Gnf/AAUKm+Kw+Dnw+8W/B\
+nxT8Hdb8QS+JNO/aO1fxT/wjegeHdE0O0+JlroWkePPh00Vx4ltPG17br4V8630LTtf0e0n8WRoNcnh\
+s724hAP47ba2uLy4t7Ozt5rq7upora1tbaKSe4ubieRYoLe3giUtNM8rKqIoLMzAAEkCv9UL/g1W+A/\
+xf+BH/BKrSYvjD4A174eXXxY+OPjz4zeANO8SwwWWq698MPFvhH4b6X4W8YHSfPa50nTdSm8N6pNYrf\
+RW091Yi21KCJ9PvrK6uPcv+CY3/Bvz+w5/wTg0bRfEk3hbR/2kv2kdM1jU9X/4aH+KXhO0GoaMW8SeH\
+/EPhW3+Hnw/utV1LS/h/d6NP4S8Oz2erQNc+IE1E6jdQavbWd+NMtv3WoAKKKKACiiigAooooAKKKKA\
+CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA//9k\
+='
+	$end 'DesignInfo'
+$end 'ProjectPreview'

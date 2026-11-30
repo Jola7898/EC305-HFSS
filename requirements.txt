@@ -1,0 +1,5 @@
+pyaedt>=1.11      # only needed for export_*.py (requires Ansys Electronics Desktop)
+numpy
+pandas
+matplotlib
+pillow
