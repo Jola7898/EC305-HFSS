@@ -1,0 +1,14 @@
+quantity,value,unit
+C_plus_minus,1.000021e-06,F
+eps_eff,105966.0,
+eps_Al2O3,9.8,
+t_oxide,70.0,nm
+etch_gain,5.0460,
+V_plus,10.0,V
+foil_height,4.0,mm
+foil_thickness,0.1,mm
+gap,0.15,mm
+turns,2.5,
+R0,0.7,mm
+pitch,0.5,mm
+roll_radius,2.300,mm

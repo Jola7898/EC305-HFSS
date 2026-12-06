@@ -3,7 +3,7 @@
 ![Ansys HFSS](https://img.shields.io/badge/Ansys%20HFSS-2025%20R2%20Student-ffb71b)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab)
 ![PyAEDT](https://img.shields.io/badge/PyAEDT-1.11-2a78d6)
-![Experiments](https://img.shields.io/badge/experiments-6%20%2B%201%20bonus-1baf7a)
+![Experiments](https://img.shields.io/badge/experiments-6%20%2B%202%20bonus-1baf7a)
 
 Full-wave electromagnetic simulations for the **EC305 Microwave and RF Communication** lab, built in **Ansys HFSS**.
 They cover transmission lines, waveguides, waveguide junctions and antennas.
@@ -21,6 +21,7 @@ Each experiment folder has the HFSS project, the exported result data, publicati
 | [EXP6](experiments/EXP6-Magic-Tee) | **Magic tee** | Sum (Σ) / difference (Δ) hybrid | 0° / 180° outputs; E–H isolation > 53 dB over X-band |
 | [EXP8](experiments/EXP8-Patch-Antenna) | **Inset-fed patch antenna**, 2.4 GHz | Return loss, bandwidth, pattern, gain | f_r = 2.38 GHz, \|S11\| = −23 dB, BW 50 MHz, 3.67 dBi |
 | [BONUS](experiments/BONUS-5G-Beamforming-Array) | **2×2 patch array**, 3.75 GHz (5G) | Beam steering by phased excitation | Beam steered to θ = 22°, 8.6 dBi gain, 11.7 dBi directivity |
+| [BONUS](experiments/BONUS-Electrolytic-Capacitor) | **Rolled Al electrolytic capacitor** (Maxwell 3D + Q3D) | Wound-foil E-field, capacitance, ESL, impedance Bode plot | C = 1.000 µF, ESL = 4.08 nH, self-resonance 2.49 MHz, ESR ≈ 3 Ω |
 
 Every write-up follows the same structure: **Aim → Theory → Model & setup → Results → Observations → Conclusion → Files**.
 The formulas are collected in [`docs/theory.md`](docs/theory.md), and every number quoted in the write-ups is in [`docs/results_summary.json`](docs/results_summary.json).
@@ -41,7 +42,7 @@ EC305-Microwave-RF-HFSS/
 │       ├── data/*.csv          ← exported traces
 │       └── figures/*.png       ← model screenshot + plots
 └── scripts/
-    ├── export_results.py       ← PyAEDT: export every HFSS report → CSV, plus model screenshot
+    ├── export_results.py       ← PyAEDT: export every HFSS report → CSV, plus model screenshot (HFSS projects only)
     ├── export_extra.py         ← PyAEDT: α/β per mode, full S-matrices, pattern cuts
     └── plot_all.py             ← matplotlib: all figures, theory overlays, summary JSON
 ```
@@ -63,7 +64,7 @@ python scripts/plot_all.py           # figures + docs/results_summary.json
 `plot_all.py` needs only the CSVs already committed here, so you can restyle the plots without HFSS installed.
 
 ## Tools
-- **Ansys Electronics Desktop 2025 R2 (Student)**: HFSS modal and terminal network solutions
+- **Ansys Electronics Desktop 2025 R2 (Student)**: HFSS modal and terminal network solutions; Maxwell 3D Electrostatic and Q3D Extractor for the capacitor bonus
 - **PyAEDT** for scripted data export
 - **NumPy / pandas / matplotlib** for analysis and plotting
 

@@ -1,0 +1,5 @@
+quantity,value,unit,note
+ACL,4.075698e-09,H,"AC values at 1 MHz; +pin -> -pin, roll shorted"
+ACR,3.658752e-03,ohm,"AC values at 1 MHz; +pin -> -pin, roll shorted"
+DCL,5.637241e-09,H,"AC values at 1 MHz; +pin -> -pin, roll shorted"
+DCR,1.887095e-03,ohm,"AC values at 1 MHz; +pin -> -pin, roll shorted"

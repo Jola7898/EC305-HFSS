@@ -135,5 +135,22 @@
     "beam_theta_deg": 22.0,
     "beam_phi_deg": 296.0,
     "broadside_gain_dBi": 5.95
+  },
+  "BONUS_ECAP": {
+    "C_uF": 1.0,
+    "eps_eff": 105966,
+    "etch_gain": 5.046,
+    "ESL_nH": 4.076,
+    "DCL_nH": 5.637,
+    "R_DC_mohm": 1.887,
+    "R_AC_1MHz_mohm": 3.659,
+    "R_electrolyte_ohm": 3.003,
+    "facing_area_mm2": 166.5,
+    "SRF_MHz": 2.493,
+    "Zmin_ohm": 3.01,
+    "tan_delta_120Hz": 0.0173,
+    "absZ_ohm_120Hz": 1323.963,
+    "absZ_ohm_10kHz": 16.242,
+    "absZ_ohm_100kHz": 3.42
   }
 }

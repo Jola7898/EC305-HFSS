@@ -444,6 +444,81 @@ def bonus() -> None:
                         "broadside_gain_dBi": round(float(10 * np.log10(g[(g.theta == 0)].gain.iloc[0])), 2)}
 
 
+# ========================================= BONUS electrolytic capacitor ======
+def ecap() -> None:
+    """Impedance Bode plot of the rolled electrolytic capacitor.
+
+    Z(f) = ESR(f) + j*w*ESL + 1/(j*w*C), with C from Maxwell (data/Ecap_capacitance.csv),
+    ESL and conductor R from Q3D (data/Ecap_Q3D_RL.csv) and an electrolyte + oxide loss model.
+    """
+    p = EXP / "BONUS-Electrolytic-Capacitor"
+    print("BONUS-ECAP")
+    cap = read(p / "data/Ecap_capacitance.csv").set_index("quantity")["value"].astype(float)
+    rl = read(p / "data/Ecap_Q3D_RL.csv").set_index("quantity")["value"].astype(float)
+    C, ESL, R_DC, R_AC_1M = cap["C_plus_minus"], rl["ACL"], rl["DCR"], rl["ACR"]
+
+    # loss model (assumed, typical values)
+    SIGMA_EFF = 0.10   # S/m, electrolyte in separator paper
+    T_SEP = 50e-6      # m, separator thickness
+    TAN_D_OX = 0.015   # anodic Al2O3 loss tangent
+    H, R0, PITCH, TURNS = cap["foil_height"] * 1e-3, cap["R0"] * 1e-3, cap["pitch"] * 1e-3, cap["turns"]
+    th = np.linspace(0, 2 * np.pi * TURNS, 4000)
+    a_facing = 2 * np.trapezoid(R0 + PITCH * th / (2 * np.pi), th) * H   # both faces of the anode foil
+    r_el = T_SEP / (SIGMA_EFF * a_facing)
+
+    f = np.logspace(1, 9, 1601)
+    w = 2 * np.pi * f
+    r_metal = np.sqrt(R_DC**2 + (R_AC_1M * np.sqrt(f / 1e6))**2)      # skin effect ~ sqrt(f)
+    esr = r_metal + r_el + TAN_D_OX / (w * C)
+    z = esr + 1j * w * ESL + 1 / (1j * w * C)
+    z_ideal = 1 / (1j * w * C)
+    f_srf = 1 / (2 * np.pi * np.sqrt(ESL * C))
+    i_srf = int(np.argmin(abs(f - f_srf)))
+    i120 = int(np.argmin(abs(f - 120)))
+
+    pd.DataFrame({"freq_Hz": f, "absZ_ohm": abs(z), "phase_deg": np.degrees(np.angle(z)),
+                  "ESR_ohm": esr, "absZ_ideal_ohm": abs(z_ideal)}).iloc[::10].to_csv(
+        p / "data/Ecap_impedance.csv", index=False, float_format="%.6g")
+
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(8.5, 6.4), sharex=True,
+                                 gridspec_kw={"height_ratios": [3, 2]})
+    for a in (a1, a2):
+        a.set_xscale("log")
+    a1.set_yscale("log")
+    a1.plot(f, abs(z_ideal), color=THEORY, ls=(0, (5, 2)), label="ideal 1 µF")
+    a1.plot(f, esr, color=S3, label="ESR(f)")
+    a1.plot(f, abs(z), color=S1, label="|Z|  (C + ESR + ESL)")
+    a1.plot(f[i_srf], abs(z[i_srf]), "o", ms=8, color=S1, mec=SURFACE, mew=2, zorder=5)
+    a1.annotate(f"self-resonance {f_srf / 1e6:.2f} MHz\n|Z|min ≈ ESR = {abs(z[i_srf]):.2f} Ω",
+                (f[i_srf], abs(z[i_srf])), xytext=(f[i_srf] * 2.5, abs(z[i_srf]) * 0.12),
+                fontsize=8.5, color=INK, arrowprops=dict(arrowstyle="-", color=INK2, lw=0.8))
+    a1.set(ylim=(1e-1, 3e4), ylabel="|Z| (Ω)",
+           title=f"BONUS · Electrolytic capacitor impedance  (C = {C * 1e6:.3f} µF, ESL = {ESL * 1e9:.2f} nH)")
+    a1.legend(loc="upper right")
+    a2.plot(f, np.degrees(np.angle(z_ideal)), color=THEORY, ls=(0, (5, 2)), label="ideal 1 µF")
+    a2.plot(f, np.degrees(np.angle(z)), color=S1, label="full model")
+    a2.axhline(0, color=INK2, lw=0.8)
+    a2.set(ylim=(-100, 100), yticks=[-90, -45, 0, 45, 90], ylabel="Phase of Z (°)", xlabel="Frequency (Hz)")
+    a2.text(20, -80, "capacitive", color=INK2, fontsize=8)
+    a2.text(2e8, 70, "inductive", color=INK2, fontsize=8)
+    a2.legend(loc="center left")
+    save(fig, p, "Ecap_impedance_bode")
+
+    def z_at(fx):
+        return round(float(abs(z[int(np.argmin(abs(f - fx)))])), 3)
+
+    SUMMARY["BONUS_ECAP"] = {
+        "C_uF": round(float(C * 1e6), 4), "eps_eff": round(float(cap["eps_eff"])),
+        "etch_gain": round(float(cap["etch_gain"]), 3),
+        "ESL_nH": round(float(ESL * 1e9), 3), "DCL_nH": round(float(rl["DCL"] * 1e9), 3),
+        "R_DC_mohm": round(float(R_DC * 1e3), 3), "R_AC_1MHz_mohm": round(float(R_AC_1M * 1e3), 3),
+        "R_electrolyte_ohm": round(float(r_el), 3), "facing_area_mm2": round(float(a_facing * 1e6), 1),
+        "SRF_MHz": round(float(f_srf / 1e6), 3), "Zmin_ohm": round(float(abs(z[i_srf])), 3),
+        "tan_delta_120Hz": round(float(esr[i120] * w[i120] * C), 4),
+        "absZ_ohm_120Hz": z_at(120), "absZ_ohm_10kHz": z_at(1e4), "absZ_ohm_100kHz": z_at(1e5),
+    }
+
+
 # ============================================================ overview ======
 def overview() -> None:
     """One collage of six headline plots for the root README."""
@@ -463,7 +538,7 @@ def overview() -> None:
 
 if __name__ == "__main__":
     trim_model_pictures()
-    for fn in (exp2, exp3, exp5, exp6, exp8, bonus, overview):
+    for fn in (exp2, exp3, exp5, exp6, exp8, bonus, ecap, overview):
         fn()
     out = ROOT / "docs" / "results_summary.json"
     out.write_text(json.dumps(SUMMARY, indent=2, default=float), encoding="utf-8")

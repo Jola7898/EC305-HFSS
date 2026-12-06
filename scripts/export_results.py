@@ -17,6 +17,7 @@ from ansys.aedt.core import Desktop, Hfss
 ROOT = Path(__file__).resolve().parents[1]
 EXPERIMENTS = ROOT / "experiments"
 AEDT_VERSION = "2025.2"
+NON_HFSS = {"RolledElectrolyticCap"}   # BONUS-Electrolytic-Capacitor exports via its own scripts
 
 
 def safe(name: str) -> str:
@@ -88,7 +89,7 @@ def export_project(aedt_file: Path) -> None:
 
 def main() -> None:
     only = set(sys.argv[1:])
-    files = sorted(EXPERIMENTS.glob("*/*.aedt"))
+    files = [f for f in sorted(EXPERIMENTS.glob("*/*.aedt")) if f.stem not in NON_HFSS]
     if only:
         files = [f for f in files if f.stem in only]
     with Desktop(version=AEDT_VERSION, non_graphical=False, new_desktop=True,
